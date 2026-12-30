@@ -1,0 +1,6 @@
+{
+  "name": "রক্তসেতু বাংলাদেশ",
+  "description": "বাংলাদেশের স্বেচ্ছাসেবী রক্তদান, জরুরি রক্তের আবেদন, ব্লাড গ্রুপিং ক্যাম্পেইন এবং মানবিক সমাজকল্যাণ প্ল্যাটফর্মের সম্পূর্ণ ফ্রন্টএন্ড।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
