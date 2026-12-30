@@ -36,9 +36,9 @@ export const PublicLayout: React.FC = () => {
   }, [location.pathname]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#102344]">
+    <div className="min-h-screen flex flex-col bg-[#F8F7FB] text-[#682D91]">
       {/* Emergency announcement strip */}
-      <div className="bg-[#102344] text-white text-xs">
+      <div className="bg-[#682D91] text-white text-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 min-w-0 truncate">
             <AlertCircle className="w-3.5 h-3.5 text-[#F87171] shrink-0" />
@@ -57,7 +57,7 @@ export const PublicLayout: React.FC = () => {
       {/* Sticky main navigation */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-          <Link to="/" aria-label="রক্তসেতু বাংলাদেশ হোম">
+          <Link to="/" aria-label="এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন হোম">
             <BrandLogo />
           </Link>
 
@@ -69,9 +69,9 @@ export const PublicLayout: React.FC = () => {
                 to={item.to}
                 end={item.to === '/'}
                 className={({ isActive }) =>
-                  `relative py-1 whitespace-nowrap shrink-0 transition-colors hover:text-[#102344] ${
+                  `relative py-1 whitespace-nowrap shrink-0 transition-colors hover:text-[#682D91] ${
                     isActive
-                      ? 'text-[#D62828] font-semibold after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:bg-[#D62828] after:rounded-full'
+                      ? 'text-[#ED1C24] font-semibold after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:bg-[#ED1C24] after:rounded-full'
                       : ''
                   }`
                 }
@@ -85,13 +85,13 @@ export const PublicLayout: React.FC = () => {
           <div className="hidden sm:flex items-center gap-2.5 shrink-0">
             <Link
               to="/login"
-              className="px-3.5 py-2 text-sm font-medium text-[#102344] hover:text-[#D62828] transition-colors whitespace-nowrap shrink-0"
+              className="px-3.5 py-2 text-sm font-medium text-[#682D91] hover:text-[#ED1C24] transition-colors whitespace-nowrap shrink-0"
             >
               লগইন
             </Link>
             <Link
               to="/donor-registration"
-              className="px-4 py-2 text-sm font-semibold rounded-lg bg-[#D62828] text-white hover:bg-[#A4161A] transition-colors whitespace-nowrap shrink-0"
+              className="px-4 py-2 text-sm font-semibold rounded-lg bg-[#ED1C24] text-white hover:bg-[#C41219] transition-colors whitespace-nowrap shrink-0"
             >
               রক্তদাতা হোন
             </Link>
@@ -101,7 +101,7 @@ export const PublicLayout: React.FC = () => {
           <button
             type="button"
             onClick={() => setMobileOpen(true)}
-            className="xl:hidden p-2 rounded-lg text-[#102344] hover:bg-slate-100 transition-colors shrink-0"
+            className="xl:hidden p-2 rounded-lg text-[#682D91] hover:bg-slate-100 transition-colors shrink-0"
             aria-label="মেনু খুলুন"
           >
             <Menu className="w-6 h-6" />
@@ -118,7 +118,7 @@ export const PublicLayout: React.FC = () => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setMobileOpen(false)}
-              className="absolute inset-0 bg-[#102344]/50"
+              className="absolute inset-0 bg-[#682D91]/50"
             />
             <motion.aside
               initial={{ x: '100%' }}
@@ -147,7 +147,7 @@ export const PublicLayout: React.FC = () => {
                     className={({ isActive }) =>
                       `block px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                         isActive
-                          ? 'bg-red-50 text-[#D62828] font-semibold'
+                          ? 'bg-red-50 text-[#ED1C24] font-semibold'
                           : 'text-slate-700 hover:bg-slate-50'
                       }`
                     }
@@ -180,13 +180,13 @@ export const PublicLayout: React.FC = () => {
               <div className="p-4 border-t border-slate-100 grid grid-cols-2 gap-2.5">
                 <Link
                   to="/login"
-                  className="py-2.5 text-center text-sm font-semibold rounded-lg border border-slate-200 text-[#102344]"
+                  className="py-2.5 text-center text-sm font-semibold rounded-lg border border-slate-200 text-[#682D91]"
                 >
                   লগইন
                 </Link>
                 <Link
                   to="/donor-registration"
-                  className="py-2.5 text-center text-sm font-semibold rounded-lg bg-[#D62828] text-white"
+                  className="py-2.5 text-center text-sm font-semibold rounded-lg bg-[#ED1C24] text-white"
                 >
                   রক্তদাতা হোন
                 </Link>
@@ -202,11 +202,11 @@ export const PublicLayout: React.FC = () => {
       </main>
 
       {/* Footer */}
-      <footer className="bg-[#102344] text-slate-200 mt-16">
+      <footer className="bg-[#682D91] text-slate-200 mt-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
             <div className="space-y-4">
-              <BrandLogo variant="light" />
+              <BrandLogo variant="light" full />
               <p className="text-sm text-slate-300 leading-relaxed max-w-xs">
                 বাংলাদেশের স্বেচ্ছাসেবী রক্তদান, থ্যালাসেমিয়া সচেতনতা, জরুরি রক্তের আবেদন এবং মানবিক সমাজকল্যাণে নিবেদিত অরাজনৈতিক সংগঠন।
               </p>
@@ -273,7 +273,7 @@ export const PublicLayout: React.FC = () => {
           </div>
 
           <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-            <p>© ২০২৬ রক্তসেতু বাংলাদেশ। সর্বস্বত্ব সংরক্ষিত (ফ্রন্টএন্ড ডেমো সংস্করণ)।</p>
+            <p>© ২০২৬ এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন। সর্বস্বত্ব সংরক্ষিত (ফ্রন্টএন্ড ডেমো সংস্করণ)।</p>
             <div className="flex items-center gap-5">
               <Link to="/privacy" className="hover:text-white transition-colors">গোপনীয়তা নীতি</Link>
               <Link to="/terms" className="hover:text-white transition-colors">ব্যবহারের শর্তাবলি</Link>

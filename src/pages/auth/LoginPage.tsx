@@ -25,10 +25,10 @@ export const LoginPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen grid grid-cols-1 lg:grid-cols-12 bg-[#F8FAFC]">
-      <div className="hidden lg:block lg:col-span-6 relative bg-[#102344]">
-        <SmartImage src={IMAGES.heroDonation} alt="রক্তসেতু বাংলাদেশ" className="w-full h-full object-cover opacity-70" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#102344] via-[#102344]/50 to-transparent" />
+    <div className="min-h-screen grid grid-cols-1 lg:grid-cols-12 bg-[#F8F7FB]">
+      <div className="hidden lg:block lg:col-span-6 relative bg-[#682D91]">
+        <SmartImage src={IMAGES.heroDonation} alt="এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন" className="w-full h-full object-cover opacity-70" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#682D91] via-[#682D91]/50 to-transparent" />
         <div className="absolute bottom-12 left-12 right-12 text-white">
           <BrandLogo variant="light" />
           <h2 className="mt-6 text-3xl font-bold leading-snug">
@@ -45,13 +45,13 @@ export const LoginPage: React.FC = () => {
           <Link to="/" className="lg:hidden inline-block mb-6">
             <BrandLogo />
           </Link>
-          <h1 className="text-2xl font-bold text-[#102344]">লগইন করুন</h1>
+          <h1 className="text-2xl font-bold text-[#682D91]">লগইন করুন</h1>
           <p className="mt-1.5 text-sm text-slate-500">
             ফ্রন্টএন্ড ডেমো ইউআই — কোনো প্রকৃত অথেনটিকেশন সার্ভার সংযুক্ত নেই।
           </p>
 
           {error && (
-            <div className="mt-4 p-3 rounded-lg bg-red-50 border border-red-200 text-xs text-[#A4161A] flex items-center gap-2">
+            <div className="mt-4 p-3 rounded-lg bg-red-50 border border-red-200 text-xs text-[#C41219] flex items-center gap-2">
               <AlertCircle className="w-4 h-4 shrink-0" />
               <span>{error}</span>
             </div>
@@ -65,7 +65,7 @@ export const LoginPage: React.FC = () => {
                 value={identifier}
                 onChange={(e) => setIdentifier(e.target.value)}
                 placeholder="017XXXXXXXX অথবা email@example.com"
-                className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm focus:border-[#D62828] focus:outline-none"
+                className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm focus:border-[#ED1C24] focus:outline-none"
               />
             </div>
             <div>
@@ -75,21 +75,21 @@ export const LoginPage: React.FC = () => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm focus:border-[#D62828] focus:outline-none"
+                className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm focus:border-[#ED1C24] focus:outline-none"
               />
             </div>
             <div className="flex items-center justify-between text-xs">
               <label className="inline-flex items-center gap-2 text-slate-600 cursor-pointer">
-                <input type="checkbox" className="rounded border-slate-300 text-[#D62828]" />
+                <input type="checkbox" className="rounded border-slate-300 text-[#ED1C24]" />
                 <span>মনে রাখুন</span>
               </label>
-              <Link to="/forgot-password" className="font-semibold text-[#D62828] hover:underline">
+              <Link to="/forgot-password" className="font-semibold text-[#ED1C24] hover:underline">
                 পাসওয়ার্ড ভুলে গেছেন?
               </Link>
             </div>
             <button
               type="submit"
-              className="w-full h-11 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors"
+              className="w-full h-11 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors"
             >
               লগইন (ডেমো প্রিভিউ)
             </button>
@@ -100,14 +100,14 @@ export const LoginPage: React.FC = () => {
             <div className="grid grid-cols-2 gap-2.5">
               <Link
                 to="/donor-dashboard"
-                className="py-2 rounded-lg border border-slate-200 text-center text-xs font-semibold text-[#102344] hover:bg-slate-50 inline-flex items-center justify-center gap-1"
+                className="py-2 rounded-lg border border-slate-200 text-center text-xs font-semibold text-[#682D91] hover:bg-slate-50 inline-flex items-center justify-center gap-1"
               >
                 <span>ডোনার ভিউ</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
               <Link
                 to="/admin"
-                className="py-2 rounded-lg bg-[#102344] text-center text-xs font-semibold text-white hover:bg-[#1C3563] inline-flex items-center justify-center gap-1"
+                className="py-2 rounded-lg bg-[#682D91] text-center text-xs font-semibold text-white hover:bg-[#4F1F70] inline-flex items-center justify-center gap-1"
               >
                 <span>অ্যাডমিন ভিউ</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -117,7 +117,7 @@ export const LoginPage: React.FC = () => {
 
           <p className="mt-6 text-center text-xs text-slate-600">
             নতুন অ্যাকাউন্ট প্রয়োজন?{' '}
-            <Link to="/register" className="font-semibold text-[#D62828] hover:underline">
+            <Link to="/register" className="font-semibold text-[#ED1C24] hover:underline">
               নিবন্ধন করুন
             </Link>
           </p>

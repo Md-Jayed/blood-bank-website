@@ -42,15 +42,15 @@ export const BloodAwarenessPage: React.FC = () => {
               <SmartImage src={featured.image} alt={featured.title} className="w-full h-full object-cover" />
             </div>
             <div className="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-center">
-              <div className="text-xs font-semibold text-[#D62828] mb-2">
+              <div className="text-xs font-semibold text-[#ED1C24] mb-2">
                 প্রধান প্রবন্ধ · {featured.category}
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#102344] leading-snug">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#682D91] leading-snug">
                 {featured.title}
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">{featured.excerpt}</p>
               <div className="mt-5 text-xs text-slate-500 flex items-center gap-2">
-                <strong className="text-[#102344]">{featured.author}</strong>
+                <strong className="text-[#682D91]">{featured.author}</strong>
                 <span aria-hidden="true">·</span>
                 <span>{formatBnDate(featured.date)}</span>
                 <span aria-hidden="true">·</span>
@@ -68,7 +68,7 @@ export const BloodAwarenessPage: React.FC = () => {
                 type="button"
                 onClick={() => setCat(c)}
                 className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                  cat === c ? 'bg-[#D62828] text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200/70'
+                  cat === c ? 'bg-[#ED1C24] text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200/70'
                 }`}
               >
                 {c}
@@ -111,12 +111,12 @@ export const BloodAwarenessPage: React.FC = () => {
                 <div className="p-5 flex-1 flex flex-col justify-between">
                   <div>
                     <div className="text-xs text-slate-500 flex items-center gap-1.5">
-                      <span className="font-semibold text-[#D62828]">{art.category}</span>
+                      <span className="font-semibold text-[#ED1C24]">{art.category}</span>
                       <span aria-hidden="true">·</span>
                       <Clock className="w-3 h-3" />
                       <span>{art.readTime}</span>
                     </div>
-                    <h3 className="mt-2 text-base font-bold text-[#102344] leading-snug">{art.title}</h3>
+                    <h3 className="mt-2 text-base font-bold text-[#682D91] leading-snug">{art.title}</h3>
                     <p className="mt-2 text-sm text-slate-600 line-clamp-2 leading-relaxed">{art.excerpt}</p>
                   </div>
                   <div className="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 flex justify-between">

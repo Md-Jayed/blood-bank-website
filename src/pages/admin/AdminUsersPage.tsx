@@ -45,10 +45,10 @@ export const AdminUsersPage: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">ব্যবহারকারী ও রোল ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">ব্যবহারকারী ও রোল ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">ডেমো প্রিভিউ: প্রকৃত RBAC ও নিরাপত্তা ফেজ-২ (Supabase Auth) এ যুক্ত হবে।</p>
         </div>
-        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] text-white text-sm font-semibold">
+        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold">
           <Plus className="w-4 h-4" /> নতুন ব্যবহারকারী
         </button>
       </div>
@@ -56,8 +56,8 @@ export const AdminUsersPage: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {(Object.keys(ROLE_PERMS) as AdminUser['role'][]).map((role) => (
           <div key={role} className="bg-white rounded-xl border border-slate-200 p-4">
-            <div className="flex items-center gap-1.5 text-sm font-bold text-[#102344] font-en">
-              <Shield className="w-4 h-4 text-[#D62828]" />
+            <div className="flex items-center gap-1.5 text-sm font-bold text-[#682D91] font-en">
+              <Shield className="w-4 h-4 text-[#ED1C24]" />
               <span>{role}</span>
             </div>
             <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">{ROLE_PERMS[role]}</p>
@@ -81,7 +81,7 @@ export const AdminUsersPage: React.FC = () => {
             <tbody className="divide-y divide-slate-100 text-xs">
               {users.map((u) => (
                 <tr key={u.id} className="hover:bg-slate-50">
-                  <td className="px-4 py-3 font-semibold text-[#102344]">{u.name}</td>
+                  <td className="px-4 py-3 font-semibold text-[#682D91]">{u.name}</td>
                   <td className="px-4 py-3 font-en text-slate-600">{u.email}</td>
                   <td className="px-4 py-3">
                     <select value={u.role} onChange={(e) => changeRole(u.id, e.target.value as AdminUser['role'])} className="h-8 px-2 rounded border border-slate-200 bg-white font-en text-xs">
@@ -94,7 +94,7 @@ export const AdminUsersPage: React.FC = () => {
                   <td className="px-4 py-3 text-slate-500">{u.lastActive}</td>
                   <td className="px-4 py-3"><StatusText label={u.active ? 'সক্রিয়' : 'নিষ্ক্রিয়'} variant={u.active ? 'success' : 'neutral'} /></td>
                   <td className="px-4 py-3 text-right">
-                    <button type="button" onClick={() => toggleActive(u)} className="inline-flex items-center gap-1 text-xs font-semibold text-slate-600 hover:text-[#D62828]">
+                    <button type="button" onClick={() => toggleActive(u)} className="inline-flex items-center gap-1 text-xs font-semibold text-slate-600 hover:text-[#ED1C24]">
                       <Power className="w-3.5 h-3.5" /> {u.active ? 'বন্ধ করুন' : 'চালু করুন'}
                     </button>
                   </td>
@@ -117,7 +117,7 @@ export const AdminUsersPage: React.FC = () => {
           </select>
           <div className="flex justify-end gap-2">
             <button type="button" onClick={() => setOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">যুক্ত করুন</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">যুক্ত করুন</button>
           </div>
         </form>
       </Modal>

@@ -82,7 +82,7 @@ export const BloodReportPage: React.FC = () => {
                 setQuery('RS-BG-1024');
               }}
               className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${
-                mode === 'token' ? 'bg-[#102344] text-white' : 'bg-slate-100 text-slate-700'
+                mode === 'token' ? 'bg-[#682D91] text-white' : 'bg-slate-100 text-slate-700'
               }`}
             >
               টোকেন নম্বর
@@ -94,7 +94,7 @@ export const BloodReportPage: React.FC = () => {
                 setQuery('01700000123');
               }}
               className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${
-                mode === 'mobile' ? 'bg-[#102344] text-white' : 'bg-slate-100 text-slate-700'
+                mode === 'mobile' ? 'bg-[#682D91] text-white' : 'bg-slate-100 text-slate-700'
               }`}
             >
               মোবাইল নম্বর
@@ -106,11 +106,11 @@ export const BloodReportPage: React.FC = () => {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={mode === 'token' ? 'টোকেন নম্বর লিখুন (যেমন: RS-BG-1024)' : 'মোবাইল নম্বর লিখুন (যেমন: 01700000123)'}
-              className="flex-1 h-11 px-4 rounded-lg border border-slate-200 text-sm font-mono focus:border-[#D62828] focus:outline-none"
+              className="flex-1 h-11 px-4 rounded-lg border border-slate-200 text-sm font-mono focus:border-[#ED1C24] focus:outline-none"
             />
             <button
               type="submit"
-              className="h-11 px-6 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold inline-flex items-center justify-center gap-2"
+              className="h-11 px-6 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold inline-flex items-center justify-center gap-2"
             >
               <Search className="w-4 h-4" />
               <span>রিপোর্ট খুঁজুন</span>
@@ -136,8 +136,8 @@ export const BloodReportPage: React.FC = () => {
                 ref={cardRef}
                 className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-md"
               >
-                <div className="bg-[#102344] text-white px-6 sm:px-8 py-5 flex items-center justify-between gap-4">
-                  <BrandLogo variant="light" />
+                <div className="bg-[#682D91] text-white px-6 sm:px-8 py-5 flex items-center justify-between gap-4">
+                  <BrandLogo variant="light" full />
                   <div className="text-right">
                     <div className="text-xs text-slate-300">ডিজিটাল রক্তের গ্রুপ রিপোর্ট</div>
                     <div className="text-sm font-mono font-semibold text-amber-300">{result.tokenNumber}</div>
@@ -145,8 +145,8 @@ export const BloodReportPage: React.FC = () => {
                 </div>
                 <div className="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                   <div className="md:col-span-4 text-center p-6 rounded-2xl bg-red-50 border border-red-100">
-                    <div className="text-xs font-semibold text-[#A4161A]">শনাক্তকৃত রক্তের গ্রুপ</div>
-                    <div className="mt-2 text-6xl font-bold text-[#D62828] font-en leading-none">
+                    <div className="text-xs font-semibold text-[#C41219]">শনাক্তকৃত রক্তের গ্রুপ</div>
+                    <div className="mt-2 text-6xl font-bold text-[#ED1C24] font-en leading-none">
                       {result.bloodGroup}
                     </div>
                     <div className="mt-2 text-xs font-medium text-slate-600">
@@ -156,23 +156,23 @@ export const BloodReportPage: React.FC = () => {
                   <div className="md:col-span-8 space-y-3 text-sm">
                     <div className="flex justify-between py-2 border-b border-slate-100">
                       <span className="text-slate-500">অংশগ্রহণকারীর নাম</span>
-                      <strong className="text-[#102344]">{result.participantName}</strong>
+                      <strong className="text-[#682D91]">{result.participantName}</strong>
                     </div>
                     <div className="flex justify-between py-2 border-b border-slate-100">
                       <span className="text-slate-500">ক্যাম্পেইনের নাম</span>
-                      <strong className="text-[#102344] text-right">{result.campaignName}</strong>
+                      <strong className="text-[#682D91] text-right">{result.campaignName}</strong>
                     </div>
                     <div className="flex justify-between py-2 border-b border-slate-100">
                       <span className="text-slate-500">তারিখ</span>
-                      <strong className="text-[#102344]">{formatBnDate(result.campaignDate)}</strong>
+                      <strong className="text-[#682D91]">{formatBnDate(result.campaignDate)}</strong>
                     </div>
                     <div className="flex justify-between py-2 border-b border-slate-100">
                       <span className="text-slate-500">স্থান</span>
-                      <strong className="text-[#102344]">{result.venue}</strong>
+                      <strong className="text-[#682D91]">{result.venue}</strong>
                     </div>
                     <div className="flex justify-between py-2">
                       <span className="text-slate-500">পরীক্ষক</span>
-                      <strong className="text-[#102344] text-xs">{result.verifiedBy}</strong>
+                      <strong className="text-[#682D91] text-xs">{result.verifiedBy}</strong>
                     </div>
                   </div>
                 </div>
@@ -185,7 +185,7 @@ export const BloodReportPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={handleDownloadPng}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-200 bg-white text-sm font-semibold text-[#102344] hover:bg-slate-50"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-200 bg-white text-sm font-semibold text-[#682D91] hover:bg-slate-50"
                 >
                   <Download className="w-4 h-4" />
                   <span>ইমেজ ডাউনলোড (PNG)</span>
@@ -193,7 +193,7 @@ export const BloodReportPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={handleDownloadPdf}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold"
                 >
                   <FileDown className="w-4 h-4" />
                   <span>PDF ডাউনলোড</span>

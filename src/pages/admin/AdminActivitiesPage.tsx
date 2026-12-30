@@ -108,10 +108,10 @@ export const AdminActivitiesPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">কার্যক্রম ও পোস্ট ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">কার্যক্রম ও পোস্ট ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">খসড়া, অনুমোদনের অপেক্ষায় এবং প্রকাশিত পোস্ট পরিচালনা করুন।</p>
         </div>
-        <button type="button" onClick={openNew} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold">
+        <button type="button" onClick={openNew} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold">
           <Plus className="w-4 h-4" /> নতুন পোস্ট
         </button>
       </div>
@@ -123,7 +123,7 @@ export const AdminActivitiesPage: React.FC = () => {
             type="button"
             onClick={() => setStatusTab(t)}
             className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${
-              statusTab === t ? 'bg-[#102344] text-white' : 'bg-white border border-slate-200 text-slate-700'
+              statusTab === t ? 'bg-[#682D91] text-white' : 'bg-white border border-slate-200 text-slate-700'
             }`}
           >
             {t}
@@ -147,12 +147,12 @@ export const AdminActivitiesPage: React.FC = () => {
                     showIcon={false}
                   />
                 </div>
-                <h3 className="text-sm font-bold text-[#102344] leading-snug">{a.title}</h3>
+                <h3 className="text-sm font-bold text-[#682D91] leading-snug">{a.title}</h3>
                 <div className="mt-1 text-[11px] text-slate-500">{formatBnDate(a.date)} · {a.location}</div>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                 {a.status !== 'প্রকাশিত' ? (
-                  <button type="button" onClick={() => publish(a)} className="inline-flex items-center gap-1 text-xs font-semibold text-[#16A34A]">
+                  <button type="button" onClick={() => publish(a)} className="inline-flex items-center gap-1 text-xs font-semibold text-[#00A651]">
                     <CheckCircle2 className="w-3.5 h-3.5" /> প্রকাশ
                   </button>
                 ) : (
@@ -160,7 +160,7 @@ export const AdminActivitiesPage: React.FC = () => {
                 )}
                 <div className="flex gap-1">
                   <button type="button" onClick={() => openEdit(a)} className="p-1.5 rounded hover:bg-slate-100 text-slate-600"><Pencil className="w-3.5 h-3.5" /></button>
-                  <button type="button" onClick={() => setDeleteTarget(a)} className="p-1.5 rounded hover:bg-red-50 text-[#D62828]"><Trash2 className="w-3.5 h-3.5" /></button>
+                  <button type="button" onClick={() => setDeleteTarget(a)} className="p-1.5 rounded hover:bg-red-50 text-[#ED1C24]"><Trash2 className="w-3.5 h-3.5" /></button>
                 </div>
               </div>
             </div>
@@ -189,7 +189,7 @@ export const AdminActivitiesPage: React.FC = () => {
             <label className="block text-xs font-semibold text-slate-700 mb-1">ছবি নির্বাচন (ডেমো গ্যালারি)</label>
             <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
               {Object.values(IMAGES).map((img) => (
-                <button key={img} type="button" onClick={() => setForm({ ...form, image: img })} className={`h-14 rounded-lg overflow-hidden border-2 ${form.image === img ? 'border-[#D62828]' : 'border-transparent'}`}>
+                <button key={img} type="button" onClick={() => setForm({ ...form, image: img })} className={`h-14 rounded-lg overflow-hidden border-2 ${form.image === img ? 'border-[#ED1C24]' : 'border-transparent'}`}>
                   <SmartImage src={img} alt="বিকল্প ছবি" className="w-full h-full object-cover" />
                 </button>
               ))}
@@ -212,7 +212,7 @@ export const AdminActivitiesPage: React.FC = () => {
           </div>
           <div className="flex justify-end gap-2">
             <button type="button" onClick={() => setModalOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">সংরক্ষণ</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">সংরক্ষণ</button>
           </div>
         </form>
       </Modal>

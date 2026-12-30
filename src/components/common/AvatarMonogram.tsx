@@ -17,7 +17,7 @@ const SIZES = {
 
 export const AvatarMonogram: React.FC<AvatarMonogramProps> = ({
   name,
-  color = '#102344',
+  color = '#682D91',
   size = 'md',
   className = '',
 }) => {

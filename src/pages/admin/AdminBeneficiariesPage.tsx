@@ -49,17 +49,17 @@ export const AdminBeneficiariesPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">উপকারভোগী ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">উপকারভোগী ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">গোপনীয়তা রক্ষার্থে সকল ব্যক্তিগত তথ্য মাস্ককৃত আকারে প্রদর্শিত হচ্ছে।</p>
         </div>
-        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold">
+        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold">
           <Plus className="w-4 h-4" /> উপকারভোগী যুক্ত
         </button>
       </div>
 
       <div className="flex flex-wrap gap-2">
         {['সব', 'শীতবস্ত্র বিতরণ', 'ইফতার সামগ্রী বিতরণ', 'বন্যার্তদের সহায়তা', 'এতিমদের সহায়তা'].map((p) => (
-          <button key={p} type="button" onClick={() => setProject(p)} className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${project === p ? 'bg-[#102344] text-white' : 'bg-white border border-slate-200 text-slate-700'}`}>
+          <button key={p} type="button" onClick={() => setProject(p)} className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${project === p ? 'bg-[#682D91] text-white' : 'bg-white border border-slate-200 text-slate-700'}`}>
             {p}
           </button>
         ))}
@@ -81,7 +81,7 @@ export const AdminBeneficiariesPage: React.FC = () => {
             <tbody className="divide-y divide-slate-100 text-xs">
               {filtered.map((b) => (
                 <tr key={b.id} className={b.duplicateWarning ? 'bg-amber-50/60' : 'hover:bg-slate-50'}>
-                  <td className="px-4 py-3 font-semibold text-[#102344]">{b.maskedName}</td>
+                  <td className="px-4 py-3 font-semibold text-[#682D91]">{b.maskedName}</td>
                   <td className="px-4 py-3 font-mono text-slate-500">
                     <div>{b.maskedNid}</div>
                     <div>{b.maskedPhone}</div>
@@ -124,7 +124,7 @@ export const AdminBeneficiariesPage: React.FC = () => {
           <textarea rows={3} placeholder="সহায়তার বিবরণ" value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} className="w-full p-3 rounded-lg border border-slate-200" />
           <div className="flex justify-end gap-2">
             <button type="button" onClick={() => setOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">সংরক্ষণ</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">সংরক্ষণ</button>
           </div>
         </form>
       </Modal>

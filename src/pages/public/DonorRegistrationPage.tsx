@@ -108,10 +108,10 @@ export const DonorRegistrationPage: React.FC = () => {
         verified: false,
         memberSince: new Date().toISOString().slice(0, 10),
         badges: ['নবীন রক্তদাতা'],
-        bio: 'রক্তসেতু বাংলাদেশে সদ্য নিবন্ধিত স্বেচ্ছাসেবী রক্তদাতা (ডেমো)।',
+        bio: 'এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশনে সদ্য নিবন্ধিত স্বেচ্ছাসেবী রক্তদাতা (ডেমো)।',
         donationHistory: [],
         gratitudeNotes: [],
-        avatarColor: '#D62828',
+        avatarColor: '#ED1C24',
       },
       ...prev,
     ]);
@@ -129,23 +129,23 @@ export const DonorRegistrationPage: React.FC = () => {
         />
         <div className="max-w-xl mx-auto px-4 py-14">
           <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center">
-            <div className="w-14 h-14 rounded-full bg-emerald-50 text-[#16A34A] flex items-center justify-center mx-auto mb-4">
+            <div className="w-14 h-14 rounded-full bg-emerald-50 text-[#00A651] flex items-center justify-center mx-auto mb-4">
               <CheckCircle2 className="w-8 h-8" />
             </div>
-            <h2 className="text-2xl font-bold text-[#102344]">ধন্যবাদ, {form.fullName}!</h2>
+            <h2 className="text-2xl font-bold text-[#682D91]">ধন্যবাদ, {form.fullName}!</h2>
             <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
               আপনার তথ্য বর্তমান সেশনের ডেমো রক্তদাতা তালিকায় যুক্ত করা হয়েছে। প্রকৃত ডেটাবেস সংরক্ষণ ও যাচাইকরণ ফেজ-২ (Supabase সংযোগের পর) চালু হবে।
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Link
                 to="/find-donors"
-                className="px-5 py-2.5 rounded-lg bg-[#D62828] text-white text-sm font-semibold hover:bg-[#A4161A]"
+                className="px-5 py-2.5 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold hover:bg-[#C41219]"
               >
                 ডোনার ডিরেক্টরি দেখুন
               </Link>
               <Link
                 to="/donor-dashboard"
-                className="px-5 py-2.5 rounded-lg border border-slate-200 text-[#102344] text-sm font-semibold hover:bg-slate-50"
+                className="px-5 py-2.5 rounded-lg border border-slate-200 text-[#682D91] text-sm font-semibold hover:bg-slate-50"
               >
                 ডোনার ড্যাশবোর্ড (ডেমো)
               </Link>
@@ -172,12 +172,12 @@ export const DonorRegistrationPage: React.FC = () => {
               <div key={label} className="text-center">
                 <div
                   className={`h-2 rounded-full transition-colors ${
-                    idx <= step ? 'bg-[#D62828]' : 'bg-slate-200'
+                    idx <= step ? 'bg-[#ED1C24]' : 'bg-slate-200'
                   }`}
                 />
                 <div
                   className={`mt-2 text-[11px] sm:text-xs font-medium truncate ${
-                    idx === step ? 'text-[#D62828] font-bold' : idx < step ? 'text-[#102344]' : 'text-slate-400'
+                    idx === step ? 'text-[#ED1C24] font-bold' : idx < step ? 'text-[#682D91]' : 'text-slate-400'
                   }`}
                 >
                   {toBnNumber(idx + 1)}. {label}
@@ -188,13 +188,13 @@ export const DonorRegistrationPage: React.FC = () => {
         </div>
 
         <form onSubmit={handleSubmit} className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8">
-          <h2 className="text-xl font-bold text-[#102344] mb-1">
+          <h2 className="text-xl font-bold text-[#682D91] mb-1">
             ধাপ {toBnNumber(step + 1)}: {STEPS[step]}
           </h2>
           <p className="text-xs text-slate-500 mb-6">প্রয়োজনীয় ঘরগুলো সঠিক তথ্য দিয়ে পূরণ করুন।</p>
 
           {error && (
-            <div className="mb-5 p-3 rounded-lg bg-red-50 border border-red-200 text-xs font-medium text-[#A4161A]">
+            <div className="mb-5 p-3 rounded-lg bg-red-50 border border-red-200 text-xs font-medium text-[#C41219]">
               {error}
             </div>
           )}
@@ -208,7 +208,7 @@ export const DonorRegistrationPage: React.FC = () => {
                   value={form.fullName}
                   onChange={(e) => setForm({ ...form, fullName: e.target.value })}
                   placeholder="আপনার পূর্ণ নাম লিখুন"
-                  className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm focus:border-[#D62828] focus:outline-none"
+                  className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm focus:border-[#ED1C24] focus:outline-none"
                 />
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -219,7 +219,7 @@ export const DonorRegistrationPage: React.FC = () => {
                     value={form.mobile}
                     onChange={(e) => setForm({ ...form, mobile: e.target.value })}
                     placeholder="017XXXXXXXX"
-                    className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm font-en focus:border-[#D62828] focus:outline-none"
+                    className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm font-en focus:border-[#ED1C24] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -229,7 +229,7 @@ export const DonorRegistrationPage: React.FC = () => {
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
                     placeholder="example@email.com"
-                    className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm font-en focus:border-[#D62828] focus:outline-none"
+                    className="w-full h-11 px-3.5 rounded-lg border border-slate-200 text-sm font-en focus:border-[#ED1C24] focus:outline-none"
                   />
                 </div>
               </div>
@@ -258,7 +258,7 @@ export const DonorRegistrationPage: React.FC = () => {
               </div>
               <div>
                 <label className="block text-sm font-semibold text-slate-700 mb-1.5">প্রোফাইল ছবি (ডেমো আপলোড)</label>
-                <label className="flex items-center justify-center gap-2 h-14 px-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 text-xs text-slate-600 cursor-pointer hover:border-[#D62828] transition-colors">
+                <label className="flex items-center justify-center gap-2 h-14 px-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 text-xs text-slate-600 cursor-pointer hover:border-[#ED1C24] transition-colors">
                   <Upload className="w-4 h-4" />
                   <span>{form.photoName || 'ছবি নির্বাচন করুন (JPG/PNG)'}</span>
                   <input
@@ -284,8 +284,8 @@ export const DonorRegistrationPage: React.FC = () => {
                       onClick={() => setForm({ ...form, bloodGroup: g })}
                       className={`h-12 rounded-xl font-bold font-en border transition-colors ${
                         form.bloodGroup === g
-                          ? 'bg-[#D62828] text-white border-[#D62828]'
-                          : 'bg-white text-[#102344] border-slate-200 hover:border-[#D62828]/50'
+                          ? 'bg-[#ED1C24] text-white border-[#ED1C24]'
+                          : 'bg-white text-[#682D91] border-slate-200 hover:border-[#ED1C24]/50'
                       }`}
                     >
                       {g}
@@ -372,7 +372,7 @@ export const DonorRegistrationPage: React.FC = () => {
                   type="checkbox"
                   checked={form.consent}
                   onChange={(e) => setForm({ ...form, consent: e.target.checked })}
-                  className="mt-1 rounded border-slate-300 text-[#D62828] focus:ring-[#D62828]"
+                  className="mt-1 rounded border-slate-300 text-[#ED1C24] focus:ring-[#ED1C24]"
                 />
                 <span>
                   আমি সম্মত যে আমার ফোন নম্বর ও সঠিক ঠিকানা গোপন থাকবে এবং জরুরি প্রয়োজনে কেবল অনুমোদিত সমন্বয়কের মাধ্যমে যোগাযোগ করা হবে।
@@ -385,23 +385,23 @@ export const DonorRegistrationPage: React.FC = () => {
             <div className="space-y-3 text-sm bg-slate-50 rounded-xl p-5 border border-slate-200">
               <div className="flex justify-between py-1.5 border-b border-slate-200/70">
                 <span className="text-slate-500">পূর্ণ নাম</span>
-                <strong className="text-[#102344]">{form.fullName}</strong>
+                <strong className="text-[#682D91]">{form.fullName}</strong>
               </div>
               <div className="flex justify-between py-1.5 border-b border-slate-200/70">
                 <span className="text-slate-500">মোবাইল নম্বর</span>
-                <strong className="text-[#102344] font-en">{form.mobile}</strong>
+                <strong className="text-[#682D91] font-en">{form.mobile}</strong>
               </div>
               <div className="flex justify-between py-1.5 border-b border-slate-200/70">
                 <span className="text-slate-500">রক্তের গ্রুপ</span>
-                <strong className="text-[#D62828] font-en">{form.bloodGroup}</strong>
+                <strong className="text-[#ED1C24] font-en">{form.bloodGroup}</strong>
               </div>
               <div className="flex justify-between py-1.5 border-b border-slate-200/70">
                 <span className="text-slate-500">লিঙ্গ</span>
-                <strong className="text-[#102344]">{form.gender}</strong>
+                <strong className="text-[#682D91]">{form.gender}</strong>
               </div>
               <div className="flex justify-between py-1.5">
                 <span className="text-slate-500">অবস্থান</span>
-                <strong className="text-[#102344]">
+                <strong className="text-[#682D91]">
                   {form.upazila}, {form.district}
                 </strong>
               </div>
@@ -426,7 +426,7 @@ export const DonorRegistrationPage: React.FC = () => {
               <button
                 type="button"
                 onClick={handleNext}
-                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-[#102344] text-white text-sm font-semibold hover:bg-[#1C3563]"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-[#682D91] text-white text-sm font-semibold hover:bg-[#4F1F70]"
               >
                 <span>পরবর্তী ধাপ</span>
                 <ArrowRight className="w-4 h-4" />
@@ -434,7 +434,7 @@ export const DonorRegistrationPage: React.FC = () => {
             ) : (
               <button
                 type="submit"
-                className="px-6 py-2.5 rounded-lg bg-[#D62828] text-white text-sm font-semibold hover:bg-[#A4161A]"
+                className="px-6 py-2.5 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold hover:bg-[#C41219]"
               >
                 ডেমো নিবন্ধন সম্পন্ন করুন
               </button>

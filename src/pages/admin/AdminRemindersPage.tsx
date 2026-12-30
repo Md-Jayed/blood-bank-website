@@ -25,14 +25,14 @@ export const AdminRemindersPage: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">রিমাইন্ডার ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">রিমাইন্ডার ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">৯০ বা ১২০ দিন পর স্বয়ংক্রিয় রক্তদান রিমাইন্ডার সময়সূচি (ডেমো ইন্টারফেস)।</p>
         </div>
         <div className="inline-flex items-center p-1 rounded-lg bg-slate-200/70 text-xs font-semibold">
-          <button type="button" onClick={() => setIntervalDays(90)} className={`px-3.5 py-1.5 rounded-md ${settings.reminderIntervalDays === 90 ? 'bg-[#102344] text-white' : 'text-slate-700'}`}>
+          <button type="button" onClick={() => setIntervalDays(90)} className={`px-3.5 py-1.5 rounded-md ${settings.reminderIntervalDays === 90 ? 'bg-[#682D91] text-white' : 'text-slate-700'}`}>
             ৯০ দিন
           </button>
-          <button type="button" onClick={() => setIntervalDays(120)} className={`px-3.5 py-1.5 rounded-md ${settings.reminderIntervalDays === 120 ? 'bg-[#102344] text-white' : 'text-slate-700'}`}>
+          <button type="button" onClick={() => setIntervalDays(120)} className={`px-3.5 py-1.5 rounded-md ${settings.reminderIntervalDays === 120 ? 'bg-[#682D91] text-white' : 'text-slate-700'}`}>
             ১২০ দিন
           </button>
         </div>
@@ -41,21 +41,21 @@ export const AdminRemindersPage: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className="bg-white rounded-xl border border-slate-200 p-5">
           <div className="text-xs text-slate-500">আসন্ন রিমাইন্ডার</div>
-          <div className="mt-2 text-3xl font-bold text-[#102344] tabular-nums">{toBnNumber(upcomingCount)}</div>
+          <div className="mt-2 text-3xl font-bold text-[#682D91] tabular-nums">{toBnNumber(upcomingCount)}</div>
         </div>
         <div className="bg-white rounded-xl border border-slate-200 p-5">
           <div className="text-xs text-slate-500">প্রেরিত (ডেমো)</div>
-          <div className="mt-2 text-3xl font-bold text-[#16A34A] tabular-nums">{toBnNumber(sentCount)}</div>
+          <div className="mt-2 text-3xl font-bold text-[#00A651] tabular-nums">{toBnNumber(sentCount)}</div>
         </div>
         <div className="bg-white rounded-xl border border-slate-200 p-5">
           <div className="text-xs text-slate-500">ব্যর্থ (ডেমো)</div>
-          <div className="mt-2 text-3xl font-bold text-[#D62828] tabular-nums">{toBnNumber(failedCount)}</div>
+          <div className="mt-2 text-3xl font-bold text-[#ED1C24] tabular-nums">{toBnNumber(failedCount)}</div>
         </div>
       </div>
 
       <div className="flex flex-wrap gap-2">
         {(['সব', 'আসন্ন', 'প্রেরিত', 'ব্যর্থ'] as const).map((t) => (
-          <button key={t} type="button" onClick={() => setTab(t)} className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${tab === t ? 'bg-[#D62828] text-white' : 'bg-white border border-slate-200 text-slate-700'}`}>
+          <button key={t} type="button" onClick={() => setTab(t)} className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold ${tab === t ? 'bg-[#ED1C24] text-white' : 'bg-white border border-slate-200 text-slate-700'}`}>
             {t}
           </button>
         ))}
@@ -78,10 +78,10 @@ export const AdminRemindersPage: React.FC = () => {
               {filtered.map((r) => (
                 <tr key={r.id} className="hover:bg-slate-50">
                   <td className="px-4 py-3">
-                    <div className="font-semibold text-[#102344]">{r.donorName}</div>
+                    <div className="font-semibold text-[#682D91]">{r.donorName}</div>
                     <div className="font-mono text-[11px] text-slate-400">{r.donorCode}</div>
                   </td>
-                  <td className="px-4 py-3 font-en font-bold text-[#D62828]">{r.bloodGroup}</td>
+                  <td className="px-4 py-3 font-en font-bold text-[#ED1C24]">{r.bloodGroup}</td>
                   <td className="px-4 py-3 tabular-nums">{toBnNumber(r.intervalDays)} দিন</td>
                   <td className="px-4 py-3 whitespace-nowrap">{formatBnDate(r.scheduledDate)}</td>
                   <td className="px-4 py-3 text-slate-600 inline-flex items-center gap-1"><BellRing className="w-3.5 h-3.5 text-slate-400" /> {r.channel}</td>

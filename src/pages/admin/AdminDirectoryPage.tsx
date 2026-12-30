@@ -49,17 +49,17 @@ export const AdminDirectoryPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">হাসপাতাল ও অ্যাম্বুলেন্স ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">হাসপাতাল ও অ্যাম্বুলেন্স ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">সকল যোগাযোগ নম্বর কেবল নমুনা ডেটা হিসেবে ব্যবহৃত।</p>
         </div>
-        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] text-white text-sm font-semibold">
+        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold">
           <Plus className="w-4 h-4" /> নতুন এন্ট্রি
         </button>
       </div>
 
       <div className="inline-flex p-1 rounded-lg bg-slate-200/70">
-        <button type="button" onClick={() => setTab('hospital')} className={`px-4 py-1.5 rounded-md text-xs font-semibold ${tab === 'hospital' ? 'bg-white text-[#102344] shadow-sm' : 'text-slate-600'}`}>হাসপাতাল</button>
-        <button type="button" onClick={() => setTab('ambulance')} className={`px-4 py-1.5 rounded-md text-xs font-semibold ${tab === 'ambulance' ? 'bg-white text-[#102344] shadow-sm' : 'text-slate-600'}`}>অ্যাম্বুলেন্স</button>
+        <button type="button" onClick={() => setTab('hospital')} className={`px-4 py-1.5 rounded-md text-xs font-semibold ${tab === 'hospital' ? 'bg-white text-[#682D91] shadow-sm' : 'text-slate-600'}`}>হাসপাতাল</button>
+        <button type="button" onClick={() => setTab('ambulance')} className={`px-4 py-1.5 rounded-md text-xs font-semibold ${tab === 'ambulance' ? 'bg-white text-[#682D91] shadow-sm' : 'text-slate-600'}`}>অ্যাম্বুলেন্স</button>
       </div>
 
       <div className="bg-white rounded-xl border border-slate-200 overflow-hidden">
@@ -77,12 +77,12 @@ export const AdminDirectoryPage: React.FC = () => {
             <tbody className="divide-y divide-slate-100 text-xs">
               {filtered.map((item) => (
                 <tr key={item.id} className="hover:bg-slate-50">
-                  <td className="px-4 py-3 font-semibold text-[#102344]">{item.name}</td>
+                  <td className="px-4 py-3 font-semibold text-[#682D91]">{item.name}</td>
                   <td className="px-4 py-3 text-slate-600">{item.category}</td>
                   <td className="px-4 py-3 text-slate-600">{item.district}</td>
                   <td className="px-4 py-3 font-mono text-slate-500">{item.samplePhone}</td>
                   <td className="px-4 py-3 text-right">
-                    <button type="button" onClick={() => { setDirectory((prev) => prev.filter((x) => x.id !== item.id)); showToast('ডেমো এন্ট্রি সরানো হয়েছে।', 'warning'); }} className="p-1.5 rounded hover:bg-red-50 text-[#D62828]">
+                    <button type="button" onClick={() => { setDirectory((prev) => prev.filter((x) => x.id !== item.id)); showToast('ডেমো এন্ট্রি সরানো হয়েছে।', 'warning'); }} className="p-1.5 rounded hover:bg-red-50 text-[#ED1C24]">
                       <Trash2 className="w-4 h-4" />
                     </button>
                   </td>
@@ -106,7 +106,7 @@ export const AdminDirectoryPage: React.FC = () => {
           <input type="text" value={form.samplePhone} onChange={(e) => setForm({ ...form, samplePhone: e.target.value })} className="w-full h-10 px-3 rounded-lg border border-slate-200 font-mono" />
           <div className="flex justify-end gap-2">
             <button type="button" onClick={() => setOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">সংরক্ষণ</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">সংরক্ষণ</button>
           </div>
         </form>
       </Modal>

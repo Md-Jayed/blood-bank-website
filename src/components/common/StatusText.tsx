@@ -10,11 +10,11 @@ interface StatusTextProps {
 }
 
 const STYLES: Record<StatusVariant, string> = {
-  success: 'text-[#16A34A]',
+  success: 'text-[#00A651]',
   warning: 'text-[#D97706]',
-  danger: 'text-[#D62828]',
+  danger: 'text-[#ED1C24]',
   neutral: 'text-slate-600',
-  navy: 'text-[#102344]',
+  navy: 'text-[#682D91]',
 };
 
 export const StatusText: React.FC<StatusTextProps> = ({

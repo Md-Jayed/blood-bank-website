@@ -76,7 +76,7 @@ export const BloodRequestPage: React.FC = () => {
       />
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div className="mb-6 p-4 rounded-xl bg-red-50 border border-red-200 flex gap-3 items-start text-sm text-[#A4161A]">
+        <div className="mb-6 p-4 rounded-xl bg-red-50 border border-red-200 flex gap-3 items-start text-sm text-[#C41219]">
           <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5" />
           <div className="leading-relaxed">
             <strong>জরুরি বিজ্ঞপ্তি:</strong> এটি একটি ফ্রন্টএন্ড ডেমো প্ল্যাটফর্ম। বাস্তব জরুরি চিকিৎসার ক্ষেত্রে নিকটস্থ সরকারি হাসপাতাল বা অনুমোদিত ব্লাড ব্যাংকের সাথে সরাসরি যোগাযোগ করুন।
@@ -85,16 +85,16 @@ export const BloodRequestPage: React.FC = () => {
 
         {submitted ? (
           <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center">
-            <CheckCircle2 className="w-12 h-12 text-[#16A34A] mx-auto mb-3" />
-            <h2 className="text-xl font-bold text-[#102344]">আবেদনটি ডেমো তালিকায় যুক্ত হয়েছে</h2>
+            <CheckCircle2 className="w-12 h-12 text-[#00A651] mx-auto mb-3" />
+            <h2 className="text-xl font-bold text-[#682D91]">আবেদনটি ডেমো তালিকায় যুক্ত হয়েছে</h2>
             <p className="mt-2 text-sm text-slate-600">
               আপনি এখন জরুরি আবেদন বোর্ডে সেটি দেখতে পারবেন অথবা সামাজিক মাধ্যমে শেয়ার করার জন্য জরুরি পোস্টার তৈরি করতে পারবেন।
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Link to="/emergency-requests" className="px-5 py-2.5 rounded-lg bg-[#102344] text-white text-sm font-semibold">
+              <Link to="/emergency-requests" className="px-5 py-2.5 rounded-lg bg-[#682D91] text-white text-sm font-semibold">
                 জরুরি তালিকা দেখুন
               </Link>
-              <Link to="/emergency-poster" className="px-5 py-2.5 rounded-lg bg-[#D62828] text-white text-sm font-semibold">
+              <Link to="/emergency-poster" className="px-5 py-2.5 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold">
                 জরুরি পোস্টার তৈরি করুন
               </Link>
             </div>
@@ -255,7 +255,7 @@ export const BloodRequestPage: React.FC = () => {
               </Link>
               <button
                 type="submit"
-                className="px-6 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors"
+                className="px-6 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors"
               >
                 ডেমো আবেদন জমা দিন
               </button>

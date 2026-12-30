@@ -57,10 +57,10 @@ export const AdminBloodReportsPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">ব্লাড রিপোর্ট ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">ব্লাড রিপোর্ট ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">ক্যাম্পেইনে অংশগ্রহণকারীদের টোকেন ও রক্তের গ্রুপ ফলাফল।</p>
         </div>
-        <button type="button" onClick={() => setModalOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold">
+        <button type="button" onClick={() => setModalOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold">
           <Plus className="w-4 h-4" /> অংশগ্রহণকারী যুক্ত
         </button>
       </div>
@@ -93,14 +93,14 @@ export const AdminBloodReportsPage: React.FC = () => {
             <tbody className="divide-y divide-slate-100 text-xs">
               {filtered.map((r) => (
                 <tr key={r.id} className="hover:bg-slate-50">
-                  <td className="px-4 py-3 font-mono font-semibold text-[#102344]">{r.tokenNumber}</td>
-                  <td className="px-4 py-3 font-medium text-[#102344]">{r.participantName}</td>
+                  <td className="px-4 py-3 font-mono font-semibold text-[#682D91]">{r.tokenNumber}</td>
+                  <td className="px-4 py-3 font-medium text-[#682D91]">{r.participantName}</td>
                   <td className="px-4 py-3 font-mono text-slate-500">{r.maskedMobile}</td>
-                  <td className="px-4 py-3 font-en font-bold text-[#D62828]">{r.bloodGroup}</td>
+                  <td className="px-4 py-3 font-en font-bold text-[#ED1C24]">{r.bloodGroup}</td>
                   <td className="px-4 py-3 text-slate-600">{r.campaignName}</td>
                   <td className="px-4 py-3 text-slate-500 whitespace-nowrap">{formatBnDate(r.campaignDate)}</td>
                   <td className="px-4 py-3 text-right">
-                    <Link to="/blood-report" className="inline-flex items-center gap-1 text-[#102344] font-semibold hover:text-[#D62828]">
+                    <Link to="/blood-report" className="inline-flex items-center gap-1 text-[#682D91] font-semibold hover:text-[#ED1C24]">
                       <FileText className="w-3.5 h-3.5" /> দেখুন
                     </Link>
                   </td>
@@ -135,7 +135,7 @@ export const AdminBloodReportsPage: React.FC = () => {
           </div>
           <div className="flex justify-end gap-2">
             <button type="button" onClick={() => setModalOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">তৈরি করুন</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">তৈরি করুন</button>
           </div>
         </form>
       </Modal>

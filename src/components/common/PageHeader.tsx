@@ -25,18 +25,18 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
         {breadcrumbs && breadcrumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-3 flex flex-wrap items-center gap-1.5 text-sm text-slate-500">
-            <Link to="/" className="hover:text-[#D62828] transition-colors">
+            <Link to="/" className="hover:text-[#ED1C24] transition-colors">
               হোম
             </Link>
             {breadcrumbs.map((item, idx) => (
               <React.Fragment key={idx}>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                 {item.to ? (
-                  <Link to={item.to} className="hover:text-[#D62828] transition-colors">
+                  <Link to={item.to} className="hover:text-[#ED1C24] transition-colors">
                     {item.label}
                   </Link>
                 ) : (
-                  <span className="text-[#102344] font-medium">{item.label}</span>
+                  <span className="text-[#682D91] font-medium">{item.label}</span>
                 )}
               </React.Fragment>
             ))}
@@ -44,7 +44,7 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
         )}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div className="max-w-3xl">
-            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#102344] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#682D91] tracking-tight">
               {title}
             </h1>
             {description && (

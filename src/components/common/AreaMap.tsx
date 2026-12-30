@@ -64,7 +64,7 @@ export const AreaMap: React.FC<AreaMapProps> = ({
     markers.forEach((m) => {
       const circle = L.circleMarker([m.lat, m.lng], {
         radius: 13,
-        fillColor: m.color || '#D62828',
+        fillColor: m.color || '#ED1C24',
         color: '#FFFFFF',
         weight: 2.5,
         opacity: 1,
@@ -73,9 +73,9 @@ export const AreaMap: React.FC<AreaMapProps> = ({
 
       const popupContent = `
         <div style="font-family: 'Hind Siliguri', sans-serif; min-width: 170px;">
-          <div style="font-weight: 700; color: #102344; font-size: 14px; margin-bottom: 2px;">${m.title}</div>
+          <div style="font-weight: 700; color: #682D91; font-size: 14px; margin-bottom: 2px;">${m.title}</div>
           <div style="color: #475569; font-size: 12px;">${m.subtitle}</div>
-          ${m.meta ? `<div style="color: #D62828; font-weight: 600; font-size: 12px; margin-top: 4px;">${m.meta}</div>` : ''}
+          ${m.meta ? `<div style="color: #ED1C24; font-weight: 600; font-size: 12px; margin-top: 4px;">${m.meta}</div>` : ''}
         </div>
       `;
       circle.bindPopup(popupContent);

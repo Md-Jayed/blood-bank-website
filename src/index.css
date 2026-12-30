@@ -2,13 +2,19 @@
 @import "leaflet/dist/leaflet.css";
 
 @theme {
-  --color-brand-red: #D62828;
-  --color-brand-red-dark: #A4161A;
-  --color-brand-navy: #102344;
-  --color-brand-navy-light: #1C3563;
+  --color-brand-purple: #682D91;
+  --color-brand-purple-dark: #4F1F70;
+  --color-brand-purple-deep: #3B1657;
+  --color-brand-purple-tint: #F2EEF6;
+  --color-brand-red: #ED1C24;
+  --color-brand-red-dark: #C41219;
+  --color-brand-green: #00A651;
+  --color-brand-green-dark: #008742;
+  --color-brand-navy: #682D91;
+  --color-brand-navy-light: #4F1F70;
   --color-brand-surface: #FFFFFF;
-  --color-brand-bg: #F8FAFC;
-  --color-brand-success: #16A34A;
+  --color-brand-bg: #F8F7FB;
+  --color-brand-success: #00A651;
   --color-brand-warning: #F59E0B;
 
   --font-sans: "Hind Siliguri", "Inter", system-ui, -apple-system, sans-serif;
@@ -20,8 +26,8 @@
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
-    background-color: #F8FAFC;
-    color: #102344;
+    background-color: #F8F7FB;
+    color: #2E1344;
   }
 
   body {
@@ -33,7 +39,7 @@
   }
 
   button, a, input, select, textarea {
-    outline-color: #D62828;
+    outline-color: #682D91;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -65,10 +71,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(16, 35, 68, 0.16);
+  background: rgba(104, 45, 145, 0.22);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(16, 35, 68, 0.28);
+  background: rgba(104, 45, 145, 0.38);
 }

@@ -9,23 +9,23 @@ export const AboutPage: React.FC = () => {
     <div>
       <PageHeader
         title="আমাদের সম্পর্কে"
-        description="রক্তসেতু বাংলাদেশ — মানবতার সেবায়, স্বচ্ছতা ও সহমর্মিতার সাথে স্বেচ্ছাসেবী রক্তদান এবং সমাজকল্যাণ কার্যক্রম পরিচালনাকারী প্ল্যাটফর্ম।"
+        description="এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন — মানবতার সেবায়, স্বচ্ছতা ও সহমর্মিতার সাথে স্বেচ্ছাসেবী রক্তদান এবং সমাজকল্যাণ কার্যক্রম পরিচালনাকারী প্ল্যাটফর্ম।"
         breadcrumbs={[{ label: 'আমাদের সম্পর্কে' }]}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-6 space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#102344]">আমাদের ইতিহাস ও পরিচিতি</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#682D91]">আমাদের ইতিহাস ও পরিচিতি</h2>
             <p className="text-base text-slate-600 leading-relaxed">
-              একটি বিশ্ববিদ্যালয়ের ক্ষুদ্র স্বেচ্ছাসেবী দল হিসেবে শুরু হয়ে রক্তসেতু আজ দেশের বিভিন্ন জেলায় জরুরি রক্তদান সমন্বয়, বিনামূল্যে ব্লাড গ্রুপিং ক্যাম্পেইন, থ্যালাসেমিয়া সচেতনতা এবং দুর্যোগকালীন মানবিক ত্রাণ সহায়তায় কাজ করে যাচ্ছে।
+              একটি বিশ্ববিদ্যালয়ের ক্ষুদ্র স্বেচ্ছাসেবী দল হিসেবে শুরু হয়ে এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন আজ দেশের বিভিন্ন জেলায় জরুরি রক্তদান সমন্বয়, বিনামূল্যে ব্লাড গ্রুপিং ক্যাম্পেইন, থ্যালাসেমিয়া সচেতনতা এবং দুর্যোগকালীন মানবিক ত্রাণ সহায়তায় কাজ করে যাচ্ছে।
             </p>
             <p className="text-base text-slate-600 leading-relaxed">
               প্রযুক্তির মাধ্যমে রক্তদাতা ও রোগীর পরিবারের মধ্যে নিরাপদ, দ্রুত ও গোপনীয়তা-সুরক্ষিত সংযোগ স্থাপন করাই আমাদের মূল লক্ষ্য। (নোট: এই ওয়েবসাইটের সমস্ত তথ্য ডেমো হিসেবে ব্যবহৃত।)
             </p>
           </div>
           <div className="lg:col-span-6 h-72 sm:h-96 rounded-2xl overflow-hidden bg-slate-100">
-            <SmartImage src={IMAGES.groupingCamp} alt="রক্তসেতু স্বেচ্ছাসেবী দল" className="w-full h-full object-cover" />
+            <SmartImage src={IMAGES.groupingCamp} alt="এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন স্বেচ্ছাসেবী দল" className="w-full h-full object-cover" />
           </div>
         </div>
 
@@ -45,22 +45,22 @@ export const AboutPage: React.FC = () => {
             },
           ].map((item) => (
             <div key={item.title} className="bg-white rounded-2xl border border-slate-200 p-6">
-              <h3 className="text-lg font-bold text-[#102344]">{item.title}</h3>
+              <h3 className="text-lg font-bold text-[#682D91]">{item.title}</h3>
               <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">{item.text}</p>
             </div>
           ))}
         </div>
 
         <div>
-          <h2 className="text-2xl font-bold text-[#102344] mb-6">নেতৃত্ব ও সমন্বয় পর্ষদ (ডেমো)</h2>
+          <h2 className="text-2xl font-bold text-[#682D91] mb-6">নেতৃত্ব ও সমন্বয় পর্ষদ (ডেমো)</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {ORG_LEADERS.map((leader) => (
               <div key={leader.name} className="bg-white rounded-2xl border border-slate-200 p-6 text-center">
                 <div className="flex justify-center">
                   <AvatarMonogram name={leader.name} color={leader.avatarColor} size="xl" />
                 </div>
-                <h3 className="mt-4 text-base font-bold text-[#102344]">{leader.name}</h3>
-                <div className="text-xs font-semibold text-[#D62828] mt-1">{leader.role}</div>
+                <h3 className="mt-4 text-base font-bold text-[#682D91]">{leader.name}</h3>
+                <div className="text-xs font-semibold text-[#ED1C24] mt-1">{leader.role}</div>
                 <p className="mt-2.5 text-xs text-slate-600 leading-relaxed">{leader.bio}</p>
               </div>
             ))}

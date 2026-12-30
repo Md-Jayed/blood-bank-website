@@ -13,7 +13,7 @@ export const AdminActivityLogsPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">অ্যাক্টিভিটি লগ (অডিট ট্রেইল)</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">অ্যাক্টিভিটি লগ (অডিট ট্রেইল)</h2>
           <p className="text-sm text-slate-500">বর্তমান সেশনে সম্পন্ন ডেমো পরিবর্তনসমূহের রেকর্ড।</p>
         </div>
         <select value={moduleFilter} onChange={(e) => setModuleFilter(e.target.value)} className="h-9 px-3 rounded-lg border border-slate-200 bg-white text-xs">
@@ -38,10 +38,10 @@ export const AdminActivityLogsPage: React.FC = () => {
               {filtered.map((l) => (
                 <tr key={l.id} className="hover:bg-slate-50">
                   <td className="px-4 py-3">
-                    <div className="font-semibold text-[#102344]">{l.user}</div>
+                    <div className="font-semibold text-[#682D91]">{l.user}</div>
                     <div className="text-[11px] font-en text-slate-400">{l.role}</div>
                   </td>
-                  <td className="px-4 py-3 font-semibold text-[#D62828]">{l.action}</td>
+                  <td className="px-4 py-3 font-semibold text-[#ED1C24]">{l.action}</td>
                   <td className="px-4 py-3 text-slate-700">{l.module}</td>
                   <td className="px-4 py-3 text-slate-600">{l.record}</td>
                   <td className="px-4 py-3 whitespace-nowrap text-slate-500">{formatBnDate(l.date)}</td>

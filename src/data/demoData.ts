@@ -48,7 +48,7 @@ export const INITIAL_DONORS: Donor[] = [
     memberSince: '2021-05-12',
     badges: ['দশবার রক্তদাতা', 'জরুরি সাড়া হিরো', 'যাচাইকৃত সদস্য'],
     bio: 'বিশ্ববিদ্যালয়ের প্রথম বর্ষ থেকেই নিয়মিত স্বেচ্ছায় রক্তদান করছি। থ্যালাসেমিয়া শিশুদের জন্য প্রতি চার মাসে একবার রক্তদান করতে পেরে গর্বিত।',
-    avatarColor: '#102344',
+    avatarColor: '#682D91',
     donationHistory: [
       { id: 'dh-1', date: '2026-08-18', hospital: 'ঢাকা মেডিকেল কলেজ হাসপাতাল', district: 'ঢাকা', patientType: 'থ্যালাসেমিয়া রোগী', bags: 1 },
       { id: 'dh-2', date: '2026-04-20', hospital: 'বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয়', district: 'ঢাকা', patientType: 'সার্জারি রোগী', bags: 1 },
@@ -79,7 +79,7 @@ export const INITIAL_DONORS: Donor[] = [
     memberSince: '2022-02-14',
     badges: ['নিয়মিত রক্তদাতা', 'ক্যাম্পাস সমন্বয়ক'],
     bio: 'স্বেচ্ছাসেবী রক্তদাতা ও ক্যাম্পেইন অর্গানাইজার। নারীদের রক্তদানে উৎসাহিত করতে সচেতনতামূলক কাজ করছি।',
-    avatarColor: '#D62828',
+    avatarColor: '#ED1C24',
     donationHistory: [
       { id: 'dh-4', date: '2026-07-10', hospital: 'সোয়াদী হাসপাতাল, মিরপুর', district: 'ঢাকা', patientType: 'প্রসূতি জরুরি', bags: 1 },
       { id: 'dh-5', date: '2026-03-04', hospital: 'কুর্মিটোলা জেনারেল হাসপাতাল', district: 'ঢাকা', patientType: 'ডেঙ্গু রোগী', bags: 1 },
@@ -109,7 +109,7 @@ export const INITIAL_DONORS: Donor[] = [
     memberSince: '2020-01-10',
     badges: ['পনেরোবার রক্তদাতা', 'জেলা প্রতিনিধি'],
     bio: 'রক্তদানের পাশাপাশি চট্টগ্রাম অঞ্চলে ব্লাড গ্রুপিং ক্যাম্পেইন ও শীতবস্ত্র বিতরণে যুক্ত আছি।',
-    avatarColor: '#1C3563',
+    avatarColor: '#4F1F70',
     donationHistory: [
       { id: 'dh-6', date: '2026-10-25', hospital: 'চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল', district: 'চট্টগ্রাম', patientType: 'দুর্ঘটনা জরুরি', bags: 1 },
     ],
@@ -136,7 +136,7 @@ export const INITIAL_DONORS: Donor[] = [
     memberSince: '2021-09-01',
     badges: ['বিরল গ্রুপ দাতা', 'জরুরি সাড়া হিরো'],
     bio: 'AB নেগেটিভ বিরল গ্রুপ হওয়ায় সবসময় জরুরি কলের জন্য প্রস্তুত থাকার চেষ্টা করি।',
-    avatarColor: '#A4161A',
+    avatarColor: '#C41219',
     donationHistory: [
       { id: 'dh-7', date: '2026-06-15', hospital: 'সিলেট এমএজি ওসমানী মেডিকেল কলেজ', district: 'সিলেট', patientType: 'হৃদরোগ অস্ত্রোপচার', bags: 1 },
     ],
@@ -298,7 +298,7 @@ export const INITIAL_DONORS: Donor[] = [
     memberSince: '2019-02-05',
     badges: ['বিশবার রক্তদাতা', 'আজীবন মানবিক যোদ্ধা'],
     bio: '২১ বার স্বেচ্ছায় রক্তদানের অভিজ্ঞতা। মানুষের পাশে থাকতে পারাই সবচেয়ে বড় অর্জন।',
-    avatarColor: '#102344',
+    avatarColor: '#682D91',
     donationHistory: [],
     gratitudeNotes: [],
   },
@@ -425,7 +425,7 @@ export const INITIAL_ACTIVITIES: SocialActivity[] = [
     category: 'রক্তের গ্রুপিং ক্যাম্পেইন',
     excerpt: 'রাজধানীর শিক্ষাপ্রতিষ্ঠান প্রাঙ্গণে দিনব্যাপী ক্যাম্পেইনে ৬৪০ জন শিক্ষার্থী ও সাধারণ মানুষের রক্তের গ্রুপ নির্ণয় ও ডিজিটাল রিপোর্ট প্রদান করা হয়েছে।',
     content: [
-      'মানুষের মাঝে নিজের রক্তের গ্রুপ জানার অভ্যাস গড়ে তোলা এবং নিয়মিত স্বেচ্ছায় রক্তদানে উৎসাহিত করার লক্ষ্যে রক্তসেতু বাংলাদেশ এই দিনব্যাপী ক্যাম্পেইন আয়োজন করে।',
+      'মানুষের মাঝে নিজের রক্তের গ্রুপ জানার অভ্যাস গড়ে তোলা এবং নিয়মিত স্বেচ্ছায় রক্তদানে উৎসাহিত করার লক্ষ্যে এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন এই দিনব্যাপী ক্যাম্পেইন আয়োজন করে।',
       'ক্যাম্পেইনে দক্ষ মেডিকেল টেকনোলজিস্ট ও ৪৫ জন প্রশিক্ষিত স্বেচ্ছাসেবক অংশ নেন। প্রতিটি অংশগ্রহণকারীর জন্য ইউনিক টোকেন নম্বর তৈরি করা হয়েছে যাতে তারা অনলাইন থেকে ডিজিটাল রক্তের গ্রুপ রিপোর্ট সংগ্রহ করতে পারেন।',
       'দিনশেষে ১৩৫ জন নতুন তরুণ রক্তদাতা আমাদের স্বেচ্ছাসেবী ডেটাবেসে নিবন্ধনের আগ্রহ প্রকাশ করেছেন।',
     ],
@@ -447,7 +447,7 @@ export const INITIAL_ACTIVITIES: SocialActivity[] = [
     category: 'শীতবস্ত্র বিতরণ',
     excerpt: 'তীব্র শৈত্যপ্রবাহে রংপুর ও কুড়িগ্রামের প্রবীণ ও অসহায় পরিবারের মাঝে মানসম্মত উলের কম্বল ও শিশুদের গরম কাপড় পৌঁছে দিয়েছেন আমাদের স্বেচ্ছাসেবকেরা।',
     content: [
-      'প্রতি বছরের ন্যায় এ শীতেও উত্তরবঙ্গের প্রত্যন্ত অঞ্চলে ছিন্নমূল ও প্রবীণ মানুষদের কষ্ট লাঘবে রক্তসেতু বাংলাদেশ বিশেষ শীতবস্ত্র বিতরণ কর্মসূচি সম্পন্ন করেছে।',
+      'প্রতি বছরের ন্যায় এ শীতেও উত্তরবঙ্গের প্রত্যন্ত অঞ্চলে ছিন্নমূল ও প্রবীণ মানুষদের কষ্ট লাঘবে এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন বিশেষ শীতবস্ত্র বিতরণ কর্মসূচি সম্পন্ন করেছে।',
       'তালিকা প্রণয়নের সময় আমাদের স্বেচ্ছাসেবীরা বাড়ি বাড়ি গিয়ে প্রকৃত প্রাপকদের যাচাই করেন যাতে একই পরিবারে পুনরাবৃত্তি না ঘটে এবং সর্বোচ্চ সংখ্যক মানুষ উপকৃত হন।',
     ],
     date: '2026-12-05',
@@ -845,7 +845,7 @@ export const INITIAL_DIRECTORY: DirectoryEntry[] = [
   {
     id: 'dir-5',
     type: 'ambulance',
-    name: 'রক্তসেতু মানবিক অ্যাম্বুলেন্স সার্ভিস — ঢাকা (নমুনা)',
+    name: 'এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন মানবিক অ্যাম্বুলেন্স সার্ভিস — ঢাকা (নমুনা)',
     category: 'এসি ও লাইফ সাপোর্ট',
     district: 'ঢাকা',
     address: 'ধানমন্ডি ও মিরপুর জোন',
@@ -884,9 +884,9 @@ export const INITIAL_DIRECTORY: DirectoryEntry[] = [
 ];
 
 export const INITIAL_VOLUNTEERS: Volunteer[] = [
-  { id: 'vol-1', name: 'রায়হান কবির', role: 'কেন্দ্রীয় সমন্বয়ক', district: 'ঢাকা', upazila: 'ধানমন্ডি', joinedDate: '2021-04-01', points: 1240, campaignsAttended: 32, bloodDrivesLed: 14, status: 'সক্রিয়', avatarColor: '#102344' },
-  { id: 'vol-2', name: 'ইশরাত জাহান', role: 'ক্যাম্পাস লিড', district: 'ঢাকা', upazila: 'মিরপুর', joinedDate: '2022-01-15', points: 980, campaignsAttended: 24, bloodDrivesLed: 9, status: 'সক্রিয়', avatarColor: '#D62828' },
-  { id: 'vol-3', name: 'সৈকত বড়ুয়া', role: 'জরুরি ডেস্ক প্রতিনিধি', district: 'চট্টগ্রাম', upazila: 'কোতোয়ালী', joinedDate: '2022-07-10', points: 865, campaignsAttended: 19, bloodDrivesLed: 7, status: 'সক্রিয়', avatarColor: '#1C3563' },
+  { id: 'vol-1', name: 'রায়হান কবির', role: 'কেন্দ্রীয় সমন্বয়ক', district: 'ঢাকা', upazila: 'ধানমন্ডি', joinedDate: '2021-04-01', points: 1240, campaignsAttended: 32, bloodDrivesLed: 14, status: 'সক্রিয়', avatarColor: '#682D91' },
+  { id: 'vol-2', name: 'ইশরাত জাহান', role: 'ক্যাম্পাস লিড', district: 'ঢাকা', upazila: 'মিরপুর', joinedDate: '2022-01-15', points: 980, campaignsAttended: 24, bloodDrivesLed: 9, status: 'সক্রিয়', avatarColor: '#ED1C24' },
+  { id: 'vol-3', name: 'সৈকত বড়ুয়া', role: 'জরুরি ডেস্ক প্রতিনিধি', district: 'চট্টগ্রাম', upazila: 'কোতোয়ালী', joinedDate: '2022-07-10', points: 865, campaignsAttended: 19, bloodDrivesLed: 7, status: 'সক্রিয়', avatarColor: '#4F1F70' },
   { id: 'vol-4', name: 'তৌহিদুল ইসলাম', role: 'ত্রাণ লজিস্টিকস', district: 'রংপুর', upazila: 'মিঠাপুকুর', joinedDate: '2023-02-20', points: 720, campaignsAttended: 16, bloodDrivesLed: 5, status: 'সক্রিয়', avatarColor: '#0F4C5C' },
   { id: 'vol-5', name: 'মালিহা রহমান', role: 'সচেতনতা লেখক', district: 'সিলেট', upazila: 'সিলেট সদর', joinedDate: '2023-09-05', points: 540, campaignsAttended: 12, bloodDrivesLed: 4, status: 'বিরতিতে', avatarColor: '#7C2D12' },
 ];
@@ -909,7 +909,7 @@ export const INITIAL_TRANSACTIONS: FinanceTransaction[] = [
 ];
 
 export const INITIAL_GRATITUDE: GratitudeMessage[] = [
-  { id: 'grt-1', senderName: 'মোঃ শফিকুল আলম', relation: 'রোগীর বাবা, ঢাকা', district: 'ঢাকা', bloodGroup: 'O-', message: 'মধ্যরাতে আমার ছোট্ট মেয়ের জন্য ও নেগেটিভ রক্ত দরকার ছিল। রক্তসেতুর স্বেচ্ছাসেবকেরা এক ঘণ্টার মধ্যে একজন যাচাইকৃত দাতা পৌঁছে দিয়েছেন।', date: '2026-12-14', status: 'অনুমোদিত' },
+  { id: 'grt-1', senderName: 'মোঃ শফিকুল আলম', relation: 'রোগীর বাবা, ঢাকা', district: 'ঢাকা', bloodGroup: 'O-', message: 'মধ্যরাতে আমার ছোট্ট মেয়ের জন্য ও নেগেটিভ রক্ত দরকার ছিল। এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশনের স্বেচ্ছাসেবকেরা এক ঘণ্টার মধ্যে একজন যাচাইকৃত দাতা পৌঁছে দিয়েছেন।', date: '2026-12-14', status: 'অনুমোদিত' },
   { id: 'grt-2', senderName: 'নাসরিন আক্তার', relation: 'গৃহিণী, চট্টগ্রাম', district: 'চট্টগ্রাম', bloodGroup: 'A+', message: 'অপারেশনের সময় ৩ ব্যাগ রক্তের ব্যবস্থা করতে আমাদের পরিবার অসহায় হয়ে পড়েছিল। আপনাদের প্ল্যাটফর্ম ও দাতাদের প্রতি চিরকৃতজ্ঞ।', date: '2026-11-30', status: 'অনুমোদিত' },
   { id: 'grt-3', senderName: 'ইফতেখার আহমেদ', relation: 'শিক্ষার্থী, সিলেট', district: 'সিলেট', bloodGroup: 'AB-', message: 'ক্যাম্পাসে বিনামূল্যে রক্তের গ্রুপ জেনেছি এবং এখন নিজেও নিয়মিত রক্তদান করছি। দারুণ একটি মানবিক উদ্যোগ।', date: '2026-11-18', status: 'অনুমোদিত' },
   { id: 'grt-4', senderName: 'রাবেয়া খাতুন', relation: 'রোগীর বোন, রাজশাহী', district: 'রাজশাহী', bloodGroup: 'B+', message: 'রাজশাহী মেডিকেলে জরুরি মুহূর্তে দ্রুত সাড়া পাওয়ায় আমরা সত্যিই অভিভূত। সবার জন্য শুভকামনা।', date: '2026-12-26', status: 'অপেক্ষমাণ' },
@@ -917,10 +917,10 @@ export const INITIAL_GRATITUDE: GratitudeMessage[] = [
 ];
 
 export const INITIAL_USERS: AdminUser[] = [
-  { id: 'usr-1', name: 'রায়হান কবির', email: 'admin.demo@roktosetu.example', role: 'Super Admin', district: 'ঢাকা', lastActive: 'আজ, ১০:৩০ AM', active: true },
-  { id: 'usr-2', name: 'নুসরাত জাহান মিম', email: 'editor.demo@roktosetu.example', role: 'Editor', district: 'ঢাকা', lastActive: 'আজ, ০৯:১৫ AM', active: true },
-  { id: 'usr-3', name: 'মালিহা রহমান', email: 'contributor.demo@roktosetu.example', role: 'Contributor', district: 'সিলেট', lastActive: 'গতকাল', active: true },
-  { id: 'usr-4', name: 'দর্শনার্থী প্রিভিউ', email: 'guest.demo@roktosetu.example', role: 'Guest', district: '—', lastActive: 'ডেমো অ্যাকাউন্ট', active: true },
+  { id: 'usr-1', name: 'রায়হান কবির', email: 'admin.demo@hbbwelfare.example', role: 'Super Admin', district: 'ঢাকা', lastActive: 'আজ, ১০:৩০ AM', active: true },
+  { id: 'usr-2', name: 'নুসরাত জাহান মিম', email: 'editor.demo@hbbwelfare.example', role: 'Editor', district: 'ঢাকা', lastActive: 'আজ, ০৯:১৫ AM', active: true },
+  { id: 'usr-3', name: 'মালিহা রহমান', email: 'contributor.demo@hbbwelfare.example', role: 'Contributor', district: 'সিলেট', lastActive: 'গতকাল', active: true },
+  { id: 'usr-4', name: 'দর্শনার্থী প্রিভিউ', email: 'guest.demo@hbbwelfare.example', role: 'Guest', district: '—', lastActive: 'ডেমো অ্যাকাউন্ট', active: true },
 ];
 
 export const INITIAL_REMINDERS: ReminderItem[] = [
@@ -940,13 +940,13 @@ export const INITIAL_LOGS: ActivityLog[] = [
 ];
 
 export const INITIAL_SETTINGS: OrganizationSettings = {
-  orgName: 'রক্তসেতু বাংলাদেশ',
-  orgNameEn: 'RoktoSetu Bangladesh',
-  tagline: 'রক্তের অভাবে থেমে থাকবে না কোনো প্রাণ',
+  orgName: 'এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন',
+  orgNameEn: 'HBB Welfare Association',
+  tagline: 'মানবতার প্রয়োজনে, হাটহাজারীর কল্যাণে',
   emergencyHeadline: 'জরুরি প্রয়োজনে রক্তের আবেদন করুন অথবা নিবন্ধিত রক্তদাতা খুঁজুন — এটি একটি ফ্রন্টএন্ড ডেমো সংস্করণ',
-  email: 'contact.demo@roktosetu.example',
+  email: 'contact.demo@hbbwelfare.example',
   sampleHotline: '০১৭০০-০০০০০০ (নমুনা হটলাইন)',
-  address: 'বাড়ি ১২, রোড ৪, ধানমন্ডি, ঢাকা-১২০৫ (নমুনা ঠিকানা)',
+  address: 'হাটহাজারী, চট্টগ্রাম, বাংলাদেশ (নমুনা ঠিকানা)',
   facebookUrl: 'https://facebook.com',
   youtubeUrl: 'https://youtube.com',
   hideDonorPhone: true,
@@ -968,12 +968,12 @@ export const MONTHLY_REGISTRATION_DATA = [
 ];
 
 export const BLOOD_GROUP_DIST_DATA = [
-  { group: 'O+', count: 318, color: '#D62828' },
-  { group: 'B+', count: 294, color: '#102344' },
-  { group: 'A+', count: 246, color: '#A4161A' },
-  { group: 'AB+', count: 112, color: '#1C3563' },
+  { group: 'O+', count: 318, color: '#ED1C24' },
+  { group: 'B+', count: 294, color: '#682D91' },
+  { group: 'A+', count: 246, color: '#C41219' },
+  { group: 'AB+', count: 112, color: '#4F1F70' },
   { group: 'O-', count: 48, color: '#F59E0B' },
-  { group: 'A-', count: 39, color: '#16A34A' },
+  { group: 'A-', count: 39, color: '#00A651' },
   { group: 'B-', count: 41, color: '#475569' },
   { group: 'AB-', count: 24, color: '#94A3B8' },
 ];
@@ -998,9 +998,9 @@ export const CAMPAIGN_PERFORMANCE_DATA = [
 ];
 
 export const ORG_LEADERS = [
-  { name: 'ডা. মাহফুজুল আলম', role: 'প্রতিষ্ঠাতা ও প্রধান উপদেষ্টা (ডেমো)', bio: 'জনস্বাস্থ্য ও নিরাপদ রক্ত সঞ্চালন বিষয়ে ১৫ বছরের অভিজ্ঞতা।', avatarColor: '#102344' },
-  { name: 'রায়হান কবির', role: 'নির্বাহী পরিচালক (ডেমো)', bio: '২০১৮ সাল থেকে দেশব্যাপী স্বেচ্ছাসেবী নেটওয়ার্ক পরিচালনায় নেতৃত্ব দিচ্ছেন।', avatarColor: '#D62828' },
-  { name: 'নুসরাত জাহান মিম', role: 'পরিচালক, ক্যাম্পেইন ও সচেতনতা (ডেমো)', bio: 'বিশ্ববিদ্যালয় পর্যায়ে থ্যালাসেমিয়া সচেতনতা ও নারী রক্তদাতা বৃদ্ধিতে সক্রিয়।', avatarColor: '#1C3563' },
+  { name: 'ডা. মাহফুজুল আলম', role: 'প্রতিষ্ঠাতা ও প্রধান উপদেষ্টা (ডেমো)', bio: 'জনস্বাস্থ্য ও নিরাপদ রক্ত সঞ্চালন বিষয়ে ১৫ বছরের অভিজ্ঞতা।', avatarColor: '#682D91' },
+  { name: 'রায়হান কবির', role: 'নির্বাহী পরিচালক (ডেমো)', bio: '২০১৮ সাল থেকে দেশব্যাপী স্বেচ্ছাসেবী নেটওয়ার্ক পরিচালনায় নেতৃত্ব দিচ্ছেন।', avatarColor: '#ED1C24' },
+  { name: 'নুসরাত জাহান মিম', role: 'পরিচালক, ক্যাম্পেইন ও সচেতনতা (ডেমো)', bio: 'বিশ্ববিদ্যালয় পর্যায়ে থ্যালাসেমিয়া সচেতনতা ও নারী রক্তদাতা বৃদ্ধিতে সক্রিয়।', avatarColor: '#4F1F70' },
   { name: 'সৈকত বড়ুয়া', role: 'অর্থ ও হিসাব সমন্বয়ক (ডেমো)', bio: 'স্বচ্ছ তহবিল ব্যবস্থাপনা ও ত্রাণ নিরীক্ষা প্রক্রিয়া তত্ত্বাবধান করছেন।', avatarColor: '#0F4C5C' },
 ];
 

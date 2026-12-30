@@ -119,7 +119,7 @@ export const AdminDonorsPage: React.FC = () => {
           bio: 'অ্যাডমিন প্যানেল থেকে যুক্ত ডেমো রক্তদাতা।',
           donationHistory: [],
           gratitudeNotes: [],
-          avatarColor: '#102344',
+          avatarColor: '#682D91',
         },
         ...prev,
       ]);
@@ -151,13 +151,13 @@ export const AdminDonorsPage: React.FC = () => {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">রক্তদাতা ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">রক্তদাতা ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">মোট {toBnNumber(donors.length)} জন রক্তদাতা (ডেমো ডেটাসেট)</p>
         </div>
         <button
           type="button"
           onClick={openAdd}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold"
         >
           <Plus className="w-4 h-4" />
           <span>নতুন রক্তদাতা</span>
@@ -206,7 +206,7 @@ export const AdminDonorsPage: React.FC = () => {
                 <th className="px-4 py-3 font-semibold">গ্রুপ</th>
                 <th className="px-4 py-3 font-semibold">অবস্থান</th>
                 <th className="px-4 py-3 font-semibold">
-                  <button type="button" onClick={() => setSortAsc((s) => !s)} className="inline-flex items-center gap-1 hover:text-[#102344]">
+                  <button type="button" onClick={() => setSortAsc((s) => !s)} className="inline-flex items-center gap-1 hover:text-[#682D91]">
                     <span>মোট দান</span>
                     <ArrowUpDown className="w-3.5 h-3.5" />
                   </button>
@@ -220,10 +220,10 @@ export const AdminDonorsPage: React.FC = () => {
               {paged.map((d) => (
                 <tr key={d.id} className="hover:bg-slate-50/70">
                   <td className="px-4 py-3">
-                    <div className="font-semibold text-[#102344]">{d.name}</div>
+                    <div className="font-semibold text-[#682D91]">{d.name}</div>
                     <div className="text-[11px] font-mono text-slate-400">{d.donorCode}</div>
                   </td>
-                  <td className="px-4 py-3 font-en font-bold text-[#D62828]">{d.bloodGroup}</td>
+                  <td className="px-4 py-3 font-en font-bold text-[#ED1C24]">{d.bloodGroup}</td>
                   <td className="px-4 py-3 text-slate-600">{d.upazila}, {d.district}</td>
                   <td className="px-4 py-3 font-semibold tabular-nums">{toBnNumber(d.totalDonations)} বার</td>
                   <td className="px-4 py-3">
@@ -235,7 +235,7 @@ export const AdminDonorsPage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => toggleVerify(d)}
-                      className={`inline-flex items-center gap-1 font-semibold ${d.verified ? 'text-[#16A34A]' : 'text-slate-400 hover:text-[#102344]'}`}
+                      className={`inline-flex items-center gap-1 font-semibold ${d.verified ? 'text-[#00A651]' : 'text-slate-400 hover:text-[#682D91]'}`}
                     >
                       <BadgeCheck className="w-4 h-4" />
                       <span>{d.verified ? 'যাচাইকৃত' : 'যাচাই করুন'}</span>
@@ -245,7 +245,7 @@ export const AdminDonorsPage: React.FC = () => {
                     <div className="flex items-center justify-end gap-1">
                       <button type="button" onClick={() => setViewDonor(d)} className="p-1.5 rounded hover:bg-slate-100 text-slate-600" aria-label="দেখুন"><Eye className="w-4 h-4" /></button>
                       <button type="button" onClick={() => openEdit(d)} className="p-1.5 rounded hover:bg-slate-100 text-slate-600" aria-label="সম্পাদনা"><Pencil className="w-4 h-4" /></button>
-                      <button type="button" onClick={() => setDeleteTarget(d)} className="p-1.5 rounded hover:bg-red-50 text-[#D62828]" aria-label="মুছে ফেলুন"><Trash2 className="w-4 h-4" /></button>
+                      <button type="button" onClick={() => setDeleteTarget(d)} className="p-1.5 rounded hover:bg-red-50 text-[#ED1C24]" aria-label="মুছে ফেলুন"><Trash2 className="w-4 h-4" /></button>
                     </div>
                   </td>
                 </tr>
@@ -261,7 +261,7 @@ export const AdminDonorsPage: React.FC = () => {
       <Modal open={Boolean(viewDonor)} onClose={() => setViewDonor(null)} title={viewDonor?.name || ''} subtitle={viewDonor?.donorCode}>
         {viewDonor && (
           <div className="space-y-3 text-sm">
-            <div className="flex justify-between py-2 border-b border-slate-100"><span className="text-slate-500">রক্তের গ্রুপ</span><strong className="text-[#D62828] font-en">{viewDonor.bloodGroup}</strong></div>
+            <div className="flex justify-between py-2 border-b border-slate-100"><span className="text-slate-500">রক্তের গ্রুপ</span><strong className="text-[#ED1C24] font-en">{viewDonor.bloodGroup}</strong></div>
             <div className="flex justify-between py-2 border-b border-slate-100"><span className="text-slate-500">অবস্থান</span><strong>{viewDonor.upazila}, {viewDonor.district}</strong></div>
             <div className="flex justify-between py-2 border-b border-slate-100"><span className="text-slate-500">মোট দান</span><strong>{toBnNumber(viewDonor.totalDonations)} বার</strong></div>
             <p className="text-xs text-slate-600 pt-1">{viewDonor.bio}</p>
@@ -315,7 +315,7 @@ export const AdminDonorsPage: React.FC = () => {
           </div>
           <div className="flex justify-end gap-2 pt-3">
             <button type="button" onClick={() => setFormOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">সংরক্ষণ করুন</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">সংরক্ষণ করুন</button>
           </div>
         </form>
       </Modal>

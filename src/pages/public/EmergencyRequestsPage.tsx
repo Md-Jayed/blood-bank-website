@@ -35,7 +35,7 @@ export const EmergencyRequestsPage: React.FC = () => {
         action={
           <Link
             to="/blood-request"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors whitespace-nowrap"
           >
             <Plus className="w-4 h-4" />
             <span>নতুন আবেদন</span>
@@ -79,12 +79,12 @@ export const EmergencyRequestsPage: React.FC = () => {
               <article key={req.id} className="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between">
                 <div>
                   <div className="flex items-start justify-between gap-3">
-                    <div className="w-12 h-12 rounded-xl bg-[#D62828] text-white font-bold text-lg flex items-center justify-center font-en">
+                    <div className="w-12 h-12 rounded-xl bg-[#ED1C24] text-white font-bold text-lg flex items-center justify-center font-en">
                       {req.bloodGroup}
                     </div>
                     <StatusText label={req.status} variant={getRequestStatusVariant(req.status)} />
                   </div>
-                  <h3 className="mt-4 text-base font-bold text-[#102344]">{req.patientName}</h3>
+                  <h3 className="mt-4 text-base font-bold text-[#682D91]">{req.patientName}</h3>
                   <p className="mt-1 text-xs text-slate-600">{req.diagnosis}</p>
                   <div className="mt-3 pt-3 border-t border-slate-100 space-y-1.5 text-xs text-slate-600">
                     <div className="flex items-start gap-1.5">
@@ -100,7 +100,7 @@ export const EmergencyRequestsPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setSelected(req)}
-                  className="mt-4 w-full py-2.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-[#102344] transition-colors"
+                  className="mt-4 w-full py-2.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-[#682D91] transition-colors"
                 >
                   বিস্তারিত দেখুন
                 </button>
@@ -115,25 +115,25 @@ export const EmergencyRequestsPage: React.FC = () => {
           <div className="space-y-3 text-sm">
             <div className="flex justify-between py-2 border-b border-slate-100">
               <span className="text-slate-500">রক্তের গ্রুপ</span>
-              <strong className="text-[#D62828] font-en">{selected.bloodGroup} ({toBnNumber(selected.bags)} ব্যাগ)</strong>
+              <strong className="text-[#ED1C24] font-en">{selected.bloodGroup} ({toBnNumber(selected.bags)} ব্যাগ)</strong>
             </div>
             <div className="flex justify-between py-2 border-b border-slate-100">
               <span className="text-slate-500">হাসপাতাল</span>
-              <strong className="text-[#102344] text-right">{selected.hospitalName}</strong>
+              <strong className="text-[#682D91] text-right">{selected.hospitalName}</strong>
             </div>
             <div className="flex justify-between py-2 border-b border-slate-100">
               <span className="text-slate-500">যোগাযোগকারী</span>
-              <strong className="text-[#102344]">{selected.contactPerson}</strong>
+              <strong className="text-[#682D91]">{selected.contactPerson}</strong>
             </div>
             <div className="flex justify-between py-2 border-b border-slate-100">
               <span className="text-slate-500">ফোন (মাস্ককৃত ডেমো)</span>
-              <strong className="text-[#102344] font-mono text-xs">{selected.maskedPhone}</strong>
+              <strong className="text-[#682D91] font-mono text-xs">{selected.maskedPhone}</strong>
             </div>
             <div className="pt-3 flex justify-end gap-2.5">
-              <Link to="/emergency-poster" className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-[#102344]">
+              <Link to="/emergency-poster" className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-[#682D91]">
                 পোস্টার তৈরি
               </Link>
-              <Link to={`/find-donors?group=${encodeURIComponent(selected.bloodGroup)}`} className="px-4 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">
+              <Link to={`/find-donors?group=${encodeURIComponent(selected.bloodGroup)}`} className="px-4 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">
                 ডোনার খুঁজুন
               </Link>
             </div>

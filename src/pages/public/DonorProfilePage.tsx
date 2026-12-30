@@ -55,13 +55,13 @@ export const DonorProfilePage: React.FC = () => {
                 <AvatarMonogram name={donor.name} color={donor.avatarColor} size="xl" />
               </div>
               <div className="mt-4 flex items-center justify-center gap-1.5">
-                <h2 className="text-xl font-bold text-[#102344]">{donor.name}</h2>
-                {donor.verified && <BadgeCheck className="w-5 h-5 text-[#16A34A]" />}
+                <h2 className="text-xl font-bold text-[#682D91]">{donor.name}</h2>
+                {donor.verified && <BadgeCheck className="w-5 h-5 text-[#00A651]" />}
               </div>
               <p className="text-xs text-slate-500 font-en mt-0.5">{donor.nameEn} · {donor.donorCode}</p>
 
               <div className="mt-4 flex items-center justify-center gap-3">
-                <span className="px-4 py-1.5 rounded-xl bg-[#D62828] text-white font-bold text-lg font-en">
+                <span className="px-4 py-1.5 rounded-xl bg-[#ED1C24] text-white font-bold text-lg font-en">
                   {donor.bloodGroup}
                 </span>
                 <StatusText
@@ -76,16 +76,16 @@ export const DonorProfilePage: React.FC = () => {
                     <MapPin className="w-4 h-4 text-slate-400" />
                     এলাকা
                   </span>
-                  <strong className="text-[#102344]">
+                  <strong className="text-[#682D91]">
                     {donor.upazila}, {donor.district}
                   </strong>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="inline-flex items-center gap-1.5">
-                    <Droplets className="w-4 h-4 text-[#D62828]" />
+                    <Droplets className="w-4 h-4 text-[#ED1C24]" />
                     মোট রক্তদান
                   </span>
-                  <strong className="text-[#102344] tabular-nums">
+                  <strong className="text-[#682D91] tabular-nums">
                     {toBnNumber(donor.totalDonations)} বার
                   </strong>
                 </div>
@@ -94,7 +94,7 @@ export const DonorProfilePage: React.FC = () => {
                     <Calendar className="w-4 h-4 text-slate-400" />
                     শেষ রক্তদান
                   </span>
-                  <strong className="text-[#102344]">{formatBnDate(donor.lastDonationDate)}</strong>
+                  <strong className="text-[#682D91]">{formatBnDate(donor.lastDonationDate)}</strong>
                 </div>
               </div>
 
@@ -102,14 +102,14 @@ export const DonorProfilePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setRequestOpen(true)}
-                  className="w-full py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors"
+                  className="w-full py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors"
                 >
                   রক্তের জন্য অনুরোধ করুন
                 </button>
                 <button
                   type="button"
                   onClick={handleShare}
-                  className="w-full py-2.5 rounded-lg border border-slate-200 text-[#102344] hover:bg-slate-50 text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
+                  className="w-full py-2.5 rounded-lg border border-slate-200 text-[#682D91] hover:bg-slate-50 text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
                 >
                   <Share2 className="w-4 h-4" />
                   <span>শেয়ার করুন</span>
@@ -117,9 +117,9 @@ export const DonorProfilePage: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-[#102344] text-white rounded-2xl p-5 text-xs leading-relaxed">
+            <div className="bg-[#682D91] text-white rounded-2xl p-5 text-xs leading-relaxed">
               <div className="flex items-center gap-2 font-semibold mb-2">
-                <ShieldCheck className="w-4 h-4 text-[#4ADE80]" />
+                <ShieldCheck className="w-4 h-4 text-[#2ED573]" />
                 <span>দাতার গোপনীয়তা সুরক্ষা</span>
               </div>
               <p className="text-slate-300">
@@ -131,18 +131,18 @@ export const DonorProfilePage: React.FC = () => {
           {/* Right details */}
           <div className="lg:col-span-8 space-y-6">
             <div className="bg-white rounded-2xl border border-slate-200 p-6">
-              <h3 className="text-lg font-bold text-[#102344]">পরিচিতি</h3>
+              <h3 className="text-lg font-bold text-[#682D91]">পরিচিতি</h3>
               <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">{donor.bio}</p>
 
               <div className="mt-6 pt-5 border-t border-slate-100">
-                <h4 className="text-sm font-bold text-[#102344] mb-3 inline-flex items-center gap-1.5">
+                <h4 className="text-sm font-bold text-[#682D91] mb-3 inline-flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-[#F59E0B]" />
                   <span>অর্জিত সম্মাননা</span>
                 </h4>
                 <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-700">
                   {donor.badges.map((b) => (
                     <span key={b} className="inline-flex items-center gap-1.5 font-medium">
-                      <Award className="w-3.5 h-3.5 text-[#D62828]" />
+                      <Award className="w-3.5 h-3.5 text-[#ED1C24]" />
                       {b}
                     </span>
                   ))}
@@ -151,7 +151,7 @@ export const DonorProfilePage: React.FC = () => {
             </div>
 
             <div className="bg-white rounded-2xl border border-slate-200 p-6">
-              <h3 className="text-lg font-bold text-[#102344] mb-4">রক্তদানের ইতিহাস (ডেমো)</h3>
+              <h3 className="text-lg font-bold text-[#682D91] mb-4">রক্তদানের ইতিহাস (ডেমো)</h3>
               {donor.donationHistory.length === 0 ? (
                 <p className="text-sm text-slate-500">এখনো কোনো বিস্তারিত রেকর্ড যুক্ত করা হয়নি।</p>
               ) : (
@@ -159,13 +159,13 @@ export const DonorProfilePage: React.FC = () => {
                   {donor.donationHistory.map((item) => (
                     <div key={item.id} className="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm">
                       <div>
-                        <div className="font-semibold text-[#102344]">{item.hospital}</div>
+                        <div className="font-semibold text-[#682D91]">{item.hospital}</div>
                         <div className="text-xs text-slate-500 mt-0.5">
                           {item.patientType} · {item.district}
                         </div>
                       </div>
                       <div className="text-xs text-slate-600 sm:text-right">
-                        <div className="font-semibold text-[#102344]">{formatBnDate(item.date)}</div>
+                        <div className="font-semibold text-[#682D91]">{formatBnDate(item.date)}</div>
                         <div className="tabular-nums">{toBnNumber(item.bags)} ব্যাগ</div>
                       </div>
                     </div>
@@ -175,8 +175,8 @@ export const DonorProfilePage: React.FC = () => {
             </div>
 
             <div className="bg-white rounded-2xl border border-slate-200 p-6">
-              <h3 className="text-lg font-bold text-[#102344] mb-4 inline-flex items-center gap-2">
-                <Heart className="w-4 h-4 text-[#D62828]" />
+              <h3 className="text-lg font-bold text-[#682D91] mb-4 inline-flex items-center gap-2">
+                <Heart className="w-4 h-4 text-[#ED1C24]" />
                 <span>কৃতজ্ঞতা বার্তা</span>
               </h3>
               {donor.gratitudeNotes.length === 0 ? (
@@ -187,7 +187,7 @@ export const DonorProfilePage: React.FC = () => {
                     <div key={g.id} className="p-4 rounded-xl bg-slate-50 border border-slate-100">
                       <p className="text-sm text-slate-700 leading-relaxed">{g.message}</p>
                       <div className="mt-2 text-xs text-slate-500">
-                        <strong className="text-[#102344]">{g.from}</strong> · {formatBnDate(g.date)}
+                        <strong className="text-[#682D91]">{g.from}</strong> · {formatBnDate(g.date)}
                       </div>
                     </div>
                   ))}
@@ -217,7 +217,7 @@ export const DonorProfilePage: React.FC = () => {
           </button>
           <Link
             to="/blood-request"
-            className="px-4 py-2 rounded-lg bg-[#D62828] text-white text-sm font-semibold hover:bg-[#A4161A]"
+            className="px-4 py-2 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold hover:bg-[#C41219]"
           >
             জরুরি আবেদন ফর্মে যান
           </Link>

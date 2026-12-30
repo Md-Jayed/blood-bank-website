@@ -26,7 +26,7 @@ export const BloodAwarenessDetailPage: React.FC = () => {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 mb-5">
-          <span className="font-semibold text-[#D62828]">{article.category}</span>
+          <span className="font-semibold text-[#ED1C24]">{article.category}</span>
           <span className="inline-flex items-center gap-1"><Calendar className="w-3.5 h-3.5" /> {formatBnDate(article.date)}</span>
           <span className="inline-flex items-center gap-1"><Clock className="w-3.5 h-3.5" /> {article.readTime}</span>
         </div>
@@ -36,7 +36,7 @@ export const BloodAwarenessDetailPage: React.FC = () => {
         </div>
 
         <article className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 space-y-5 text-base sm:text-lg text-slate-700 leading-[1.85]">
-          <p className="font-semibold text-[#102344]">{article.excerpt}</p>
+          <p className="font-semibold text-[#682D91]">{article.excerpt}</p>
           {article.content.map((para, i) => (
             <p key={i}>{para}</p>
           ))}
@@ -46,12 +46,12 @@ export const BloodAwarenessDetailPage: React.FC = () => {
         </article>
 
         <div className="mt-12">
-          <h2 className="text-xl font-bold text-[#102344] mb-4">আরও পড়ুন</h2>
+          <h2 className="text-xl font-bold text-[#682D91] mb-4">আরও পড়ুন</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {related.map((item) => (
               <Link key={item.id} to={`/blood-awareness/${item.slug}`} className="bg-white rounded-2xl border border-slate-200 p-4 hover:border-slate-300 transition-colors">
-                <div className="text-xs font-semibold text-[#D62828]">{item.category}</div>
-                <h3 className="mt-1 text-sm font-bold text-[#102344] leading-snug">{item.title}</h3>
+                <div className="text-xs font-semibold text-[#ED1C24]">{item.category}</div>
+                <h3 className="mt-1 text-sm font-bold text-[#682D91] leading-snug">{item.title}</h3>
                 <div className="mt-2 text-xs text-slate-500">{item.readTime}</div>
               </Link>
             ))}

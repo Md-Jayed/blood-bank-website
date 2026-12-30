@@ -8,9 +8,9 @@ export const DonorDonationsPage: React.FC = () => {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-[#102344]">রক্তদানের ইতিহাস</h1>
+        <h1 className="text-2xl font-bold text-[#682D91]">রক্তদানের ইতিহাস</h1>
         <p className="text-sm text-slate-500 mt-1">
-          মোট সফল রক্তদান: <strong className="text-[#D62828] tabular-nums">{toBnNumber(currentDonor.totalDonations)} বার</strong> (ডেমো রেকর্ড)।
+          মোট সফল রক্তদান: <strong className="text-[#ED1C24] tabular-nums">{toBnNumber(currentDonor.totalDonations)} বার</strong> (ডেমো রেকর্ড)।
         </p>
       </div>
 
@@ -29,11 +29,11 @@ export const DonorDonationsPage: React.FC = () => {
             <tbody className="divide-y divide-slate-100">
               {currentDonor.donationHistory.map((item) => (
                 <tr key={item.id} className="hover:bg-slate-50/70">
-                  <td className="px-5 py-3.5 whitespace-nowrap font-medium text-[#102344]">{formatBnDate(item.date)}</td>
+                  <td className="px-5 py-3.5 whitespace-nowrap font-medium text-[#682D91]">{formatBnDate(item.date)}</td>
                   <td className="px-5 py-3.5 text-slate-700">{item.hospital}</td>
                   <td className="px-5 py-3.5 text-slate-600">{item.district}</td>
                   <td className="px-5 py-3.5 text-slate-600">{item.patientType}</td>
-                  <td className="px-5 py-3.5 text-right font-semibold tabular-nums text-[#D62828]">{toBnNumber(item.bags)}</td>
+                  <td className="px-5 py-3.5 text-right font-semibold tabular-nums text-[#ED1C24]">{toBnNumber(item.bags)}</td>
                 </tr>
               ))}
             </tbody>

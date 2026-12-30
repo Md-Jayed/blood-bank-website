@@ -61,16 +61,16 @@ export const CampaignApplicationPage: React.FC = () => {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         {submitted ? (
           <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center">
-            <CheckCircle2 className="w-12 h-12 text-[#16A34A] mx-auto mb-3" />
-            <h2 className="text-xl font-bold text-[#102344]">আবেদন গৃহীত হয়েছে (ডেমো)</h2>
+            <CheckCircle2 className="w-12 h-12 text-[#00A651] mx-auto mb-3" />
+            <h2 className="text-xl font-bold text-[#682D91]">আবেদন গৃহীত হয়েছে (ডেমো)</h2>
             <p className="mt-2 text-sm text-slate-600">
               অ্যাডমিন ড্যাশবোর্ডের ক্যাম্পেইন আবেদন তালিকায় আপনার আবেদনটি দেখতে পারবেন।
             </p>
             <div className="mt-6 flex justify-center gap-3">
-              <Link to="/campaigns" className="px-5 py-2.5 rounded-lg bg-[#102344] text-white text-sm font-semibold">
+              <Link to="/campaigns" className="px-5 py-2.5 rounded-lg bg-[#682D91] text-white text-sm font-semibold">
                 ক্যাম্পেইন তালিকা
               </Link>
-              <Link to="/admin/campaigns" className="px-5 py-2.5 rounded-lg border border-slate-200 text-[#102344] text-sm font-semibold">
+              <Link to="/admin/campaigns" className="px-5 py-2.5 rounded-lg border border-slate-200 text-[#682D91] text-sm font-semibold">
                 অ্যাডমিন ভিউ (ডেমো)
               </Link>
             </div>
@@ -78,7 +78,7 @@ export const CampaignApplicationPage: React.FC = () => {
         ) : (
           <form onSubmit={handleSubmit} className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-6">
             <div>
-              <h2 className="text-base font-bold text-[#102344] pb-2 border-b border-slate-100 mb-4">
+              <h2 className="text-base font-bold text-[#682D91] pb-2 border-b border-slate-100 mb-4">
                 ০১. প্রতিষ্ঠানের তথ্য
               </h2>
               <div className="space-y-4">
@@ -120,7 +120,7 @@ export const CampaignApplicationPage: React.FC = () => {
             </div>
 
             <div>
-              <h2 className="text-base font-bold text-[#102344] pb-2 border-b border-slate-100 mb-4">
+              <h2 className="text-base font-bold text-[#682D91] pb-2 border-b border-slate-100 mb-4">
                 ০২. স্থান ও সম্ভাব্য সময়সূচি
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -185,7 +185,7 @@ export const CampaignApplicationPage: React.FC = () => {
             <div className="flex justify-end">
               <button
                 type="submit"
-                className="px-6 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors"
+                className="px-6 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors"
               >
                 ডেমো আবেদন জমা দিন
               </button>

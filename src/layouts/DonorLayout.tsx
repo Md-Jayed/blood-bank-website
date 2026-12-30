@@ -43,18 +43,18 @@ export const DonorLayout: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] flex">
+    <div className="min-h-screen bg-[#F8F7FB] flex">
       {/* Mobile overlay */}
       {sidebarOpen && (
         <div
-          className="fixed inset-0 bg-[#102344]/50 z-40 lg:hidden"
+          className="fixed inset-0 bg-[#682D91]/50 z-40 lg:hidden"
           onClick={() => setSidebarOpen(false)}
         />
       )}
 
       {/* Sidebar */}
       <aside
-        className={`fixed lg:sticky top-0 left-0 z-50 h-screen w-64 bg-[#102344] text-white flex flex-col shrink-0 transition-transform duration-200 ${
+        className={`fixed lg:sticky top-0 left-0 z-50 h-screen w-64 bg-[#682D91] text-white flex flex-col shrink-0 transition-transform duration-200 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         }`}
       >
@@ -74,7 +74,7 @@ export const DonorLayout: React.FC = () => {
 
         <div className="px-5 py-4 border-b border-white/10">
           <div className="flex items-center gap-3">
-            <AvatarMonogram name={currentDonor.name} color="#D62828" size="md" />
+            <AvatarMonogram name={currentDonor.name} color="#ED1C24" size="md" />
             <div className="min-w-0">
               <div className="text-sm font-semibold truncate">{currentDonor.name}</div>
               <div className="text-xs text-slate-300 font-en">
@@ -89,7 +89,7 @@ export const DonorLayout: React.FC = () => {
           >
             <span>{currentDonor.available ? 'রক্তদানে প্রস্তুত' : 'বিশ্রামে আছেন'}</span>
             {currentDonor.available ? (
-              <ToggleRight className="w-5 h-5 text-[#4ADE80]" />
+              <ToggleRight className="w-5 h-5 text-[#2ED573]" />
             ) : (
               <ToggleLeft className="w-5 h-5 text-amber-300" />
             )}
@@ -108,7 +108,7 @@ export const DonorLayout: React.FC = () => {
                 className={({ isActive }) =>
                   `flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-[#D62828] text-white'
+                      ? 'bg-[#ED1C24] text-white'
                       : 'text-slate-200 hover:bg-white/10 hover:text-white'
                   }`
                 }
@@ -149,13 +149,13 @@ export const DonorLayout: React.FC = () => {
             <button
               type="button"
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden p-2 rounded-lg text-[#102344] hover:bg-slate-100"
+              className="lg:hidden p-2 rounded-lg text-[#682D91] hover:bg-slate-100"
               aria-label="সাইডবার খুলুন"
             >
               <Menu className="w-5 h-5" />
             </button>
             <div className="min-w-0">
-              <h2 className="text-base sm:text-lg font-bold text-[#102344] truncate">
+              <h2 className="text-base sm:text-lg font-bold text-[#682D91] truncate">
                 রক্তদাতা ড্যাশবোর্ড
               </h2>
             </div>
@@ -166,7 +166,7 @@ export const DonorLayout: React.FC = () => {
             </span>
             <Link
               to="/donor-dashboard/id-card"
-              className="px-3.5 py-2 rounded-lg text-xs font-semibold bg-[#102344] text-white hover:bg-[#1C3563] transition-colors whitespace-nowrap"
+              className="px-3.5 py-2 rounded-lg text-xs font-semibold bg-[#682D91] text-white hover:bg-[#4F1F70] transition-colors whitespace-nowrap"
             >
               আইডি কার্ড দেখুন
             </Link>

@@ -59,10 +59,10 @@ export const ActivitiesPage: React.FC = () => {
               <SmartImage src={featured.image} alt={featured.title} className="w-full h-full object-cover" />
             </div>
             <div className="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-center">
-              <div className="text-xs font-semibold text-[#D62828] mb-2">
+              <div className="text-xs font-semibold text-[#ED1C24] mb-2">
                 বিশেষ প্রতিবেদন · {featured.category}
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#102344] leading-snug">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#682D91] leading-snug">
                 {featured.title}
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -85,7 +85,7 @@ export const ActivitiesPage: React.FC = () => {
               <div className="mt-6">
                 <Link
                   to={`/activities/${featured.slug}`}
-                  className="inline-flex px-5 py-2.5 rounded-lg bg-[#102344] text-white text-sm font-semibold hover:bg-[#1C3563] transition-colors"
+                  className="inline-flex px-5 py-2.5 rounded-lg bg-[#682D91] text-white text-sm font-semibold hover:bg-[#4F1F70] transition-colors"
                 >
                   বিস্তারিত পড়ুন
                 </Link>
@@ -107,7 +107,7 @@ export const ActivitiesPage: React.FC = () => {
                 }}
                 className={`px-3 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                   category === cat
-                    ? 'bg-[#D62828] text-white'
+                    ? 'bg-[#ED1C24] text-white'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200/70'
                 }`}
               >
@@ -152,18 +152,18 @@ export const ActivitiesPage: React.FC = () => {
                   <div className="p-5 flex-1 flex flex-col justify-between">
                     <div>
                       <div className="text-xs text-slate-500">
-                        <span className="font-semibold text-[#D62828]">{act.category}</span>
+                        <span className="font-semibold text-[#ED1C24]">{act.category}</span>
                         <span className="mx-1.5" aria-hidden="true">·</span>
                         <span>{formatBnDate(act.date)}</span>
                       </div>
-                      <h3 className="mt-2 text-lg font-bold text-[#102344] leading-snug">{act.title}</h3>
+                      <h3 className="mt-2 text-lg font-bold text-[#682D91] leading-snug">{act.title}</h3>
                       <p className="mt-2 text-sm text-slate-600 leading-relaxed">{act.excerpt}</p>
                     </div>
                     <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
                       <span className="text-slate-500">{act.location}</span>
                       <Link
                         to={`/activities/${act.slug}`}
-                        className="font-semibold text-[#102344] hover:text-[#D62828]"
+                        className="font-semibold text-[#682D91] hover:text-[#ED1C24]"
                       >
                         সম্পূর্ণ প্রতিবেদন →
                       </Link>

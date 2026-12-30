@@ -36,7 +36,7 @@ export const Pagination: React.FC<PaginationProps> = ({
           aria-current={p === currentPage ? 'page' : undefined}
           className={`w-9 h-9 text-sm font-semibold rounded-lg transition-colors tabular-nums ${
             p === currentPage
-              ? 'bg-[#102344] text-white'
+              ? 'bg-[#682D91] text-white'
               : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
           }`}
         >

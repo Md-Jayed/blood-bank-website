@@ -86,7 +86,7 @@ export const EmergencyPosterPage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Form */}
           <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
-            <h2 className="text-lg font-bold text-[#102344]">পোস্টারের তথ্য দিন</h2>
+            <h2 className="text-lg font-bold text-[#682D91]">পোস্টারের তথ্য দিন</h2>
             <div>
               <label className="block text-xs font-semibold text-slate-700 mb-1">রোগীর নাম</label>
               <input
@@ -170,7 +170,7 @@ export const EmergencyPosterPage: React.FC = () => {
                 type="button"
                 disabled={downloading}
                 onClick={handleDownloadPng}
-                className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-xs font-semibold disabled:opacity-60"
+                className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-xs font-semibold disabled:opacity-60"
               >
                 <Download className="w-4 h-4" />
                 <span>PNG ডাউনলোড</span>
@@ -179,7 +179,7 @@ export const EmergencyPosterPage: React.FC = () => {
                 type="button"
                 disabled={downloading}
                 onClick={handleDownloadPdf}
-                className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-[#102344] hover:bg-[#1C3563] text-white text-xs font-semibold disabled:opacity-60"
+                className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-[#682D91] hover:bg-[#4F1F70] text-white text-xs font-semibold disabled:opacity-60"
               >
                 <FileDown className="w-4 h-4" />
                 <span>PDF ডাউনলোড</span>
@@ -187,7 +187,7 @@ export const EmergencyPosterPage: React.FC = () => {
               <button
                 type="button"
                 onClick={handleShare}
-                className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg border border-slate-200 text-[#102344] hover:bg-slate-50 text-xs font-semibold"
+                className="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg border border-slate-200 text-[#682D91] hover:bg-slate-50 text-xs font-semibold"
               >
                 <Share2 className="w-4 h-4" />
                 <span>শেয়ার</span>
@@ -201,14 +201,14 @@ export const EmergencyPosterPage: React.FC = () => {
               ref={posterRef}
               className="w-full max-w-[520px] rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-white"
             >
-              <div className="bg-[#D62828] text-white px-7 py-6 flex items-center justify-between gap-4">
-                <BrandLogo variant="light" />
+              <div className="bg-[#ED1C24] text-white px-7 py-6 flex items-center justify-between gap-4">
+                <BrandLogo variant="light" full />
                 <div className="text-right text-xs font-semibold tracking-wide opacity-95">
                   জরুরি রক্তের আবেদন
                 </div>
               </div>
 
-              <div className="bg-[#102344] text-white px-7 py-7 text-center">
+              <div className="bg-[#682D91] text-white px-7 py-7 text-center">
                 <div className="text-sm text-amber-300 font-semibold">জরুরি ভিত্তিতে রক্ত প্রয়োজন</div>
                 <div className="mt-2 text-7xl sm:text-8xl font-bold font-en tracking-tight leading-none">
                   {form.bloodGroup}
@@ -222,19 +222,19 @@ export const EmergencyPosterPage: React.FC = () => {
                 <div className="grid grid-cols-1 gap-3 text-sm">
                   <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
                     <span className="text-slate-500 shrink-0">রোগীর নাম</span>
-                    <strong className="text-[#102344] text-right">{form.patientName || '—'}</strong>
+                    <strong className="text-[#682D91] text-right">{form.patientName || '—'}</strong>
                   </div>
                   <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
                     <span className="text-slate-500 shrink-0">হাসপাতাল</span>
-                    <strong className="text-[#102344] text-right">{form.hospitalName || '—'}</strong>
+                    <strong className="text-[#682D91] text-right">{form.hospitalName || '—'}</strong>
                   </div>
                   <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
                     <span className="text-slate-500 shrink-0">অবস্থান</span>
-                    <strong className="text-[#102344] text-right">{form.location || '—'}</strong>
+                    <strong className="text-[#682D91] text-right">{form.location || '—'}</strong>
                   </div>
                   <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
                     <span className="text-slate-500 shrink-0">তারিখ ও সময়</span>
-                    <strong className="text-[#102344] text-right">{form.dateTime || '—'}</strong>
+                    <strong className="text-[#682D91] text-right">{form.dateTime || '—'}</strong>
                   </div>
                 </div>
 
@@ -245,14 +245,14 @@ export const EmergencyPosterPage: React.FC = () => {
                 )}
 
                 <div className="rounded-xl bg-red-50 border border-red-100 p-4 text-center">
-                  <div className="text-xs text-[#A4161A] font-semibold">যোগাযোগ করুন</div>
-                  <div className="mt-1 text-xl font-bold text-[#102344] tabular-nums">
+                  <div className="text-xs text-[#C41219] font-semibold">যোগাযোগ করুন</div>
+                  <div className="mt-1 text-xl font-bold text-[#682D91] tabular-nums">
                     {form.contactNumber || '—'}
                   </div>
                 </div>
 
                 <div className="pt-2 text-center text-[11px] text-slate-400">
-                  রক্তসেতু বাংলাদেশ · মানবতার সেবায় একসাথে (ডেমো পোস্টার ডিজাইন)
+                  এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন · মানবতার সেবায় একসাথে (ডেমো পোস্টার ডিজাইন)
                 </div>
               </div>
             </div>

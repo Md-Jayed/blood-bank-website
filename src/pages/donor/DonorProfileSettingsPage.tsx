@@ -37,7 +37,7 @@ export const DonorProfileSettingsPage: React.FC = () => {
   return (
     <div className="max-w-3xl space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-[#102344]">আমার প্রোফাইল</h1>
+        <h1 className="text-2xl font-bold text-[#682D91]">আমার প্রোফাইল</h1>
         <p className="text-sm text-slate-500 mt-1">ব্যক্তিগত পরিচিতি ও এলাকা হালনাগাদ করুন (ডেমো)।</p>
       </div>
 
@@ -88,7 +88,7 @@ export const DonorProfileSettingsPage: React.FC = () => {
         <div className="pt-2">
           <button
             type="submit"
-            className="px-6 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold"
+            className="px-6 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold"
           >
             পরিবর্তন সংরক্ষণ করুন (ডেমো)
           </button>

@@ -19,7 +19,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({
   if (failed || !src) {
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#102344] via-[#1C3563] to-[#A4161A] text-white p-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#682D91] via-[#4F1F70] to-[#C41219] text-white p-6 text-center ${className}`}
         role="img"
         aria-label={alt}
       >

@@ -29,25 +29,25 @@ export const ContactPage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 space-y-5">
             <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-5">
-              <h2 className="text-lg font-bold text-[#102344]">যোগাযোগের ঠিকানা (নমুনা)</h2>
+              <h2 className="text-lg font-bold text-[#682D91]">যোগাযোগের ঠিকানা (নমুনা)</h2>
               <div className="flex items-start gap-3 text-sm text-slate-700">
-                <MapPin className="w-5 h-5 text-[#D62828] shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#ED1C24] shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-[#102344]">কার্যালয়</strong>
+                  <strong className="block text-[#682D91]">কার্যালয়</strong>
                   <span>{settings.address}</span>
                 </div>
               </div>
               <div className="flex items-start gap-3 text-sm text-slate-700">
-                <PhoneCall className="w-5 h-5 text-[#D62828] shrink-0 mt-0.5" />
+                <PhoneCall className="w-5 h-5 text-[#ED1C24] shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-[#102344]">হটলাইন (নমুনা)</strong>
+                  <strong className="block text-[#682D91]">হটলাইন (নমুনা)</strong>
                   <span>{settings.sampleHotline}</span>
                 </div>
               </div>
               <div className="flex items-start gap-3 text-sm text-slate-700">
-                <Mail className="w-5 h-5 text-[#D62828] shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-[#ED1C24] shrink-0 mt-0.5" />
                 <div>
-                  <strong className="block text-[#102344]">ইমেইল</strong>
+                  <strong className="block text-[#682D91]">ইমেইল</strong>
                   <span className="font-en">{settings.email}</span>
                 </div>
               </div>
@@ -55,10 +55,10 @@ export const ContactPage: React.FC = () => {
           </div>
 
           <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8">
-            <h2 className="text-lg font-bold text-[#102344] mb-5">বার্তা পাঠান (ডেমো ফর্ম)</h2>
+            <h2 className="text-lg font-bold text-[#682D91] mb-5">বার্তা পাঠান (ডেমো ফর্ম)</h2>
             {sent ? (
               <div className="p-6 rounded-xl bg-emerald-50 border border-emerald-200 text-center">
-                <CheckCircle2 className="w-10 h-10 text-[#16A34A] mx-auto mb-2" />
+                <CheckCircle2 className="w-10 h-10 text-[#00A651] mx-auto mb-2" />
                 <p className="text-sm font-semibold text-emerald-900">
                   ধন্যবাদ! আপনার বার্তাটি ডেমো সেশনে প্রদর্শনের জন্য গ্রহণ করা হয়েছে।
                 </p>
@@ -109,7 +109,7 @@ export const ContactPage: React.FC = () => {
                 </div>
                 <button
                   type="submit"
-                  className="px-6 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold"
+                  className="px-6 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold"
                 >
                   বার্তা পাঠান
                 </button>
@@ -127,9 +127,9 @@ export const ContactPage: React.FC = () => {
               id: 'hq',
               lat: 23.7461,
               lng: 90.3742,
-              title: 'রক্তসেতু বাংলাদেশ — নমুনা কার্যালয়',
+              title: 'এইচবিবি ওয়েলফেয়ার অ্যাসোসিয়েশন — নমুনা কার্যালয়',
               subtitle: 'ধানমন্ডি জোন, ঢাকা (আনুমানিক অবস্থান)',
-              color: '#D62828',
+              color: '#ED1C24',
             },
           ]}
         />

@@ -71,7 +71,7 @@ export const FindDonorsPage: React.FC = () => {
         title: `${d.name} (${d.bloodGroup})`,
         subtitle: d.areaLabel,
         meta: d.available ? 'রক্তদানে প্রস্তুত (ডেমো)' : 'বিশ্রামে আছেন',
-        color: d.available ? '#D62828' : '#F59E0B',
+        color: d.available ? '#ED1C24' : '#F59E0B',
       })),
     [filtered]
   );
@@ -135,7 +135,7 @@ export const FindDonorsPage: React.FC = () => {
               type="button"
               onClick={() => setViewMode('list')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-md transition-colors ${
-                viewMode === 'list' ? 'bg-white text-[#102344] shadow-sm' : 'text-slate-600'
+                viewMode === 'list' ? 'bg-white text-[#682D91] shadow-sm' : 'text-slate-600'
               }`}
             >
               <List className="w-3.5 h-3.5" />
@@ -145,7 +145,7 @@ export const FindDonorsPage: React.FC = () => {
               type="button"
               onClick={() => setViewMode('map')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-md transition-colors ${
-                viewMode === 'map' ? 'bg-white text-[#102344] shadow-sm' : 'text-slate-600'
+                viewMode === 'map' ? 'bg-white text-[#682D91] shadow-sm' : 'text-slate-600'
               }`}
             >
               <MapIcon className="w-3.5 h-3.5" />
@@ -169,7 +169,7 @@ export const FindDonorsPage: React.FC = () => {
                 }}
                 className={`px-3.5 py-2 text-xs font-semibold rounded-lg border transition-colors ${
                   selectedGroup === ''
-                    ? 'bg-[#102344] text-white border-[#102344]'
+                    ? 'bg-[#682D91] text-white border-[#682D91]'
                     : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                 }`}
               >
@@ -185,8 +185,8 @@ export const FindDonorsPage: React.FC = () => {
                   }}
                   className={`px-4 py-2 text-sm font-bold rounded-lg border transition-colors font-en ${
                     selectedGroup === g
-                      ? 'bg-[#D62828] text-white border-[#D62828]'
-                      : 'bg-white text-[#102344] border-slate-200 hover:border-[#D62828]/50'
+                      ? 'bg-[#ED1C24] text-white border-[#ED1C24]'
+                      : 'bg-white text-[#682D91] border-slate-200 hover:border-[#ED1C24]/50'
                   }`}
                 >
                   {g}
@@ -206,7 +206,7 @@ export const FindDonorsPage: React.FC = () => {
                   setPage(1);
                 }}
                 placeholder="নাম বা আইডি খুঁজুন"
-                className="w-full h-10 pl-9 pr-3 text-sm rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#102344] focus:outline-none"
+                className="w-full h-10 pl-9 pr-3 text-sm rounded-lg border border-slate-200 bg-slate-50 focus:bg-white focus:border-[#682D91] focus:outline-none"
               />
             </div>
             <select
@@ -216,7 +216,7 @@ export const FindDonorsPage: React.FC = () => {
                 setUpazila('');
                 setPage(1);
               }}
-              className="h-10 px-3 text-sm rounded-lg border border-slate-200 bg-white focus:border-[#102344] focus:outline-none"
+              className="h-10 px-3 text-sm rounded-lg border border-slate-200 bg-white focus:border-[#682D91] focus:outline-none"
             >
               <option value="">সকল জেলা</option>
               {BD_DISTRICTS.map((d) => (
@@ -232,7 +232,7 @@ export const FindDonorsPage: React.FC = () => {
                 setUpazila(e.target.value);
                 setPage(1);
               }}
-              className="h-10 px-3 text-sm rounded-lg border border-slate-200 bg-white disabled:bg-slate-100 disabled:text-slate-400 focus:border-[#102344] focus:outline-none"
+              className="h-10 px-3 text-sm rounded-lg border border-slate-200 bg-white disabled:bg-slate-100 disabled:text-slate-400 focus:border-[#682D91] focus:outline-none"
             >
               <option value="">সকল থানা / উপজেলা</option>
               {upazilas.map((u) => (
@@ -247,7 +247,7 @@ export const FindDonorsPage: React.FC = () => {
                 setAvailabilityFilter(e.target.value as 'all' | 'available' | 'unavailable');
                 setPage(1);
               }}
-              className="h-10 px-3 text-sm rounded-lg border border-slate-200 bg-white focus:border-[#102344] focus:outline-none"
+              className="h-10 px-3 text-sm rounded-lg border border-slate-200 bg-white focus:border-[#682D91] focus:outline-none"
             >
               <option value="all">সকল অবস্থা</option>
               <option value="available">রক্তদানে প্রস্তুত</option>
@@ -262,14 +262,14 @@ export const FindDonorsPage: React.FC = () => {
                     setVerifiedOnly(e.target.checked);
                     setPage(1);
                   }}
-                  className="rounded border-slate-300 text-[#D62828] focus:ring-[#D62828]"
+                  className="rounded border-slate-300 text-[#ED1C24] focus:ring-[#ED1C24]"
                 />
                 <span>শুধু যাচাইকৃত</span>
               </label>
               <button
                 type="button"
                 onClick={resetFilters}
-                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-[#D62828]"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-[#ED1C24]"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
                 <span>রিসেট</span>
@@ -281,7 +281,7 @@ export const FindDonorsPage: React.FC = () => {
         {/* Count */}
         <div className="mb-4 text-sm text-slate-600 flex items-center justify-between">
           <span>
-            মোট <strong className="text-[#102344] tabular-nums">{filtered.length}</strong> জন রক্তদাতা পাওয়া গেছে (ডেমো তালিকা)
+            মোট <strong className="text-[#682D91] tabular-nums">{filtered.length}</strong> জন রক্তদাতা পাওয়া গেছে (ডেমো তালিকা)
           </span>
         </div>
 
@@ -376,7 +376,7 @@ export const FindDonorsPage: React.FC = () => {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-sm font-semibold hover:bg-[#A4161A]"
+              className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-sm font-semibold hover:bg-[#C41219]"
             >
               ডেমো অনুরোধ জমা দিন
             </button>

@@ -45,14 +45,14 @@ export const DonorIdCardPage: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-[#102344]">আমার ডিজিটাল ডোনার আইডি কার্ড</h1>
+          <h1 className="text-2xl font-bold text-[#682D91]">আমার ডিজিটাল ডোনার আইডি কার্ড</h1>
           <p className="text-sm text-slate-500 mt-1">QR কোডযুক্ত ডেমো সদস্য কার্ড — PNG অথবা PDF আকারে ডাউনলোড করুন।</p>
         </div>
         <div className="flex gap-2.5">
           <button
             type="button"
             onClick={handleDownloadPng}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-[#102344] hover:bg-slate-50"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-[#682D91] hover:bg-slate-50"
           >
             <Download className="w-4 h-4" />
             <span>PNG</span>
@@ -60,7 +60,7 @@ export const DonorIdCardPage: React.FC = () => {
           <button
             type="button"
             onClick={handleDownloadPdf}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-xs font-semibold"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-xs font-semibold"
           >
             <FileDown className="w-4 h-4" />
             <span>PDF ডাউনলোড</span>
@@ -73,10 +73,10 @@ export const DonorIdCardPage: React.FC = () => {
           ref={cardRef}
           className="w-full max-w-[540px] rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-white"
         >
-          <div className="bg-[#102344] text-white px-6 py-4 flex items-center justify-between gap-4">
-            <BrandLogo variant="light" />
+          <div className="bg-[#682D91] text-white px-6 py-4 flex items-center justify-between gap-4">
+            <BrandLogo variant="light" full />
             <div className="text-right">
-              <div className="text-[11px] text-slate-300">স্বেচ্ছাসেবী রক্তদাতা পরিচয়পত্র</div>
+              <div className="text-[11px] text-slate-200">স্বেচ্ছাসেবী রক্তদাতা পরিচয়পত্র</div>
               <div className="text-xs font-mono font-semibold text-amber-300">{currentDonor.donorCode}</div>
             </div>
           </div>
@@ -85,31 +85,31 @@ export const DonorIdCardPage: React.FC = () => {
             <AvatarMonogram name={currentDonor.name} color={currentDonor.avatarColor} size="xl" />
             <div className="flex-1 text-center sm:text-left min-w-0">
               <div className="flex items-center justify-center sm:justify-start gap-1.5">
-                <h2 className="text-xl font-bold text-[#102344]">{currentDonor.name}</h2>
-                {currentDonor.verified && <BadgeCheck className="w-5 h-5 text-[#16A34A]" />}
+                <h2 className="text-xl font-bold text-[#682D91]">{currentDonor.name}</h2>
+                {currentDonor.verified && <BadgeCheck className="w-5 h-5 text-[#00A651]" />}
               </div>
               <div className="text-xs text-slate-500 font-en">{currentDonor.nameEn}</div>
               <div className="mt-3 flex flex-wrap items-center justify-center sm:justify-start gap-3 text-xs text-slate-600">
-                <span className="px-3 py-1 rounded-lg bg-[#D62828] text-white font-bold font-en text-sm">
+                <span className="px-3 py-1 rounded-lg bg-[#ED1C24] text-white font-bold font-en text-sm">
                   {currentDonor.bloodGroup}
                 </span>
                 <span>{currentDonor.upazila}, {currentDonor.district}</span>
               </div>
               <div className="mt-3 text-xs text-slate-500">
-                মোট রক্তদান: <strong className="text-[#102344] tabular-nums">{toBnNumber(currentDonor.totalDonations)} বার</strong> · সদস্য: {formatBnDate(currentDonor.memberSince)}
+                মোট রক্তদান: <strong className="text-[#682D91] tabular-nums">{toBnNumber(currentDonor.totalDonations)} বার</strong> · সদস্য: {formatBnDate(currentDonor.memberSince)}
               </div>
             </div>
             <div className="p-2.5 bg-slate-50 rounded-xl border border-slate-200 shrink-0">
               <QRCodeSVG
-                value={`ROKTOSETU-DEMO:${currentDonor.donorCode}:${currentDonor.bloodGroup}`}
+                value={`HBBWA-DEMO:${currentDonor.donorCode}:${currentDonor.bloodGroup}`}
                 size={88}
-                fgColor="#102344"
+                fgColor="#682D91"
               />
             </div>
           </div>
 
-          <div className="px-6 py-2.5 bg-red-50 border-t border-red-100 text-[11px] text-[#A4161A] flex justify-between items-center">
-            <span>রক্তের অভাবে থেমে থাকবে না কোনো প্রাণ</span>
+          <div className="px-6 py-2.5 bg-[#F2EEF6] border-t border-[#682D91]/15 text-[11px] text-[#682D91] flex justify-between items-center font-medium">
+            <span>মানবতার প্রয়োজনে, হাটহাজারীর কল্যাণে</span>
             <span className="font-en font-semibold">DEMO ID</span>
           </div>
         </div>

@@ -31,7 +31,7 @@ export const AdminVolunteersPage: React.FC = () => {
         campaignsAttended: 1,
         bloodDrivesLed: 0,
         status: 'সক্রিয়',
-        avatarColor: '#102344',
+        avatarColor: '#682D91',
       },
       ...prev,
     ]);
@@ -45,16 +45,16 @@ export const AdminVolunteersPage: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-[#102344]">স্বেচ্ছাসেবক ব্যবস্থাপনা</h2>
+          <h2 className="text-2xl font-bold text-[#682D91]">স্বেচ্ছাসেবক ব্যবস্থাপনা</h2>
           <p className="text-sm text-slate-500">স্বেচ্ছাসেবকদের তালিকা, পয়েন্ট এবং পারফরম্যান্স পরিসংখ্যান।</p>
         </div>
-        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold">
+        <button type="button" onClick={() => setOpen(true)} className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold">
           <Plus className="w-4 h-4" /> নতুন স্বেচ্ছাসেবক
         </button>
       </div>
 
       <div className="bg-white rounded-xl border border-slate-200 p-5">
-        <h3 className="text-sm font-bold text-[#102344] mb-4">স্বেচ্ছাসেবক অবদান পয়েন্ট (ডেমো)</h3>
+        <h3 className="text-sm font-bold text-[#682D91] mb-4">স্বেচ্ছাসেবক অবদান পয়েন্ট (ডেমো)</h3>
         <div className="h-56">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={chartData}>
@@ -62,7 +62,7 @@ export const AdminVolunteersPage: React.FC = () => {
               <XAxis dataKey="name" tick={{ fontSize: 12 }} />
               <YAxis tick={{ fontSize: 12 }} />
               <Tooltip />
-              <Bar dataKey="points" name="পয়েন্ট" fill="#102344" radius={[6, 6, 0, 0]} />
+              <Bar dataKey="points" name="পয়েন্ট" fill="#682D91" radius={[6, 6, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -87,13 +87,13 @@ export const AdminVolunteersPage: React.FC = () => {
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-2.5">
                       <AvatarMonogram name={v.name} color={v.avatarColor} size="sm" />
-                      <span className="font-semibold text-[#102344]">{v.name}</span>
+                      <span className="font-semibold text-[#682D91]">{v.name}</span>
                     </div>
                   </td>
                   <td className="px-4 py-3 text-slate-600">{v.role}</td>
                   <td className="px-4 py-3 text-slate-600">{v.district}</td>
                   <td className="px-4 py-3 tabular-nums">{toBnNumber(v.campaignsAttended)}টি</td>
-                  <td className="px-4 py-3 font-bold text-[#D62828] tabular-nums">{toBnNumber(v.points)}</td>
+                  <td className="px-4 py-3 font-bold text-[#ED1C24] tabular-nums">{toBnNumber(v.points)}</td>
                   <td className="px-4 py-3"><StatusText label={v.status} variant={v.status === 'সক্রিয়' ? 'success' : 'warning'} /></td>
                 </tr>
               ))}
@@ -114,7 +114,7 @@ export const AdminVolunteersPage: React.FC = () => {
           </div>
           <div className="flex justify-end gap-2">
             <button type="button" onClick={() => setOpen(false)} className="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold">বাতিল</button>
-            <button type="submit" className="px-5 py-2 rounded-lg bg-[#D62828] text-white text-xs font-semibold">যুক্ত করুন</button>
+            <button type="submit" className="px-5 py-2 rounded-lg bg-[#ED1C24] text-white text-xs font-semibold">যুক্ত করুন</button>
           </div>
         </form>
       </Modal>

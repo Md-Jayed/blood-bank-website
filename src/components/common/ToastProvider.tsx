@@ -44,9 +44,9 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 8, scale: 0.96 }}
               transition={{ duration: 0.18 }}
-              className="pointer-events-auto flex items-start gap-2.5 px-4 py-3 rounded-xl bg-[#102344] text-white shadow-xl border border-white/10 text-sm"
+              className="pointer-events-auto flex items-start gap-2.5 px-4 py-3 rounded-xl bg-[#682D91] text-white shadow-xl border border-white/10 text-sm"
             >
-              {toast.type === 'success' && <CheckCircle2 className="w-4 h-4 text-[#4ADE80] shrink-0 mt-0.5" />}
+              {toast.type === 'success' && <CheckCircle2 className="w-4 h-4 text-[#2ED573] shrink-0 mt-0.5" />}
               {toast.type === 'warning' && <AlertCircle className="w-4 h-4 text-[#FBBF24] shrink-0 mt-0.5" />}
               {toast.type === 'info' && <Info className="w-4 h-4 text-sky-300 shrink-0 mt-0.5" />}
               <span className="flex-1 leading-snug">{toast.message}</span>

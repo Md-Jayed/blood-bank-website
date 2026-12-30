@@ -31,7 +31,7 @@ export const HospitalsPage: React.FC = () => {
     title: d.name,
     subtitle: d.address,
     meta: d.samplePhone,
-    color: d.type === 'hospital' ? '#102344' : '#D62828',
+    color: d.type === 'hospital' ? '#682D91' : '#ED1C24',
   }));
 
   return (
@@ -46,7 +46,7 @@ export const HospitalsPage: React.FC = () => {
               type="button"
               onClick={() => setViewMode('list')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-md ${
-                viewMode === 'list' ? 'bg-white text-[#102344] shadow-sm' : 'text-slate-600'
+                viewMode === 'list' ? 'bg-white text-[#682D91] shadow-sm' : 'text-slate-600'
               }`}
             >
               <List className="w-3.5 h-3.5" /> তালিকা
@@ -55,7 +55,7 @@ export const HospitalsPage: React.FC = () => {
               type="button"
               onClick={() => setViewMode('map')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-md ${
-                viewMode === 'map' ? 'bg-white text-[#102344] shadow-sm' : 'text-slate-600'
+                viewMode === 'map' ? 'bg-white text-[#682D91] shadow-sm' : 'text-slate-600'
               }`}
             >
               <MapIcon className="w-3.5 h-3.5" /> মানচিত্র
@@ -75,7 +75,7 @@ export const HospitalsPage: React.FC = () => {
               type="button"
               onClick={() => setTab('hospital')}
               className={`inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-md transition-colors ${
-                tab === 'hospital' ? 'bg-[#102344] text-white' : 'text-slate-700'
+                tab === 'hospital' ? 'bg-[#682D91] text-white' : 'text-slate-700'
               }`}
             >
               <Hospital className="w-4 h-4" />
@@ -85,7 +85,7 @@ export const HospitalsPage: React.FC = () => {
               type="button"
               onClick={() => setTab('ambulance')}
               className={`inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-md transition-colors ${
-                tab === 'ambulance' ? 'bg-[#D62828] text-white' : 'text-slate-700'
+                tab === 'ambulance' ? 'bg-[#ED1C24] text-white' : 'text-slate-700'
               }`}
             >
               <Ambulance className="w-4 h-4" />
@@ -134,11 +134,11 @@ export const HospitalsPage: React.FC = () => {
                 <div>
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <div className="text-xs font-semibold text-[#D62828]">{item.category} · {item.district}</div>
-                      <h3 className="mt-1 text-lg font-bold text-[#102344]">{item.name}</h3>
+                      <div className="text-xs font-semibold text-[#ED1C24]">{item.category} · {item.district}</div>
+                      <h3 className="mt-1 text-lg font-bold text-[#682D91]">{item.name}</h3>
                     </div>
                     {item.available247 && (
-                      <span className="text-xs font-semibold text-[#16A34A] whitespace-nowrap">২৪ ঘণ্টা সেবা</span>
+                      <span className="text-xs font-semibold text-[#00A651] whitespace-nowrap">২৪ ঘণ্টা সেবা</span>
                     )}
                   </div>
                   <div className="mt-3 text-xs text-slate-600 flex items-start gap-1.5">
@@ -150,13 +150,13 @@ export const HospitalsPage: React.FC = () => {
                   </div>
                 </div>
                 <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
-                  <span className="text-xs font-mono font-semibold text-[#102344]">{item.samplePhone}</span>
+                  <span className="text-xs font-mono font-semibold text-[#682D91]">{item.samplePhone}</span>
                   <button
                     type="button"
                     onClick={() =>
                       showToast('এটি একটি নমুনা ফোন নম্বর। কোনো বাস্তব কল করা হয়নি।', 'info')
                     }
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#102344] hover:bg-[#1C3563] text-white text-xs font-semibold transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#682D91] hover:bg-[#4F1F70] text-white text-xs font-semibold transition-colors"
                   >
                     <PhoneCall className="w-3.5 h-3.5" />
                     <span>কল করুন (নমুনা)</span>

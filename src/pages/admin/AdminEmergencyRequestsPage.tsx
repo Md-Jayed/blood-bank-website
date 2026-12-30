@@ -30,7 +30,7 @@ export const AdminEmergencyRequestsPage: React.FC = () => {
   return (
     <div className="space-y-5">
       <div>
-        <h2 className="text-2xl font-bold text-[#102344]">জরুরি আবেদন অনুমোদন ও বোর্ড ব্যবস্থাপনা</h2>
+        <h2 className="text-2xl font-bold text-[#682D91]">জরুরি আবেদন অনুমোদন ও বোর্ড ব্যবস্থাপনা</h2>
         <p className="text-sm text-slate-500">হোমপেজের জরুরি বোর্ডে কোন আবেদনগুলো প্রদর্শিত হবে তা নিয়ন্ত্রণ করুন।</p>
       </div>
 
@@ -40,11 +40,11 @@ export const AdminEmergencyRequestsPage: React.FC = () => {
             <div>
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-[#D62828] text-white font-bold text-lg flex items-center justify-center font-en">
+                  <div className="w-12 h-12 rounded-xl bg-[#ED1C24] text-white font-bold text-lg flex items-center justify-center font-en">
                     {r.bloodGroup}
                   </div>
                   <div>
-                    <div className="font-bold text-[#102344]">{r.patientName}</div>
+                    <div className="font-bold text-[#682D91]">{r.patientName}</div>
                     <div className="text-xs text-slate-500">{r.hospitalName}, {r.district}</div>
                   </div>
                 </div>
@@ -56,7 +56,7 @@ export const AdminEmergencyRequestsPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => approveEmergency(r.id, r.patientName)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#16A34A] text-white text-xs font-semibold hover:bg-emerald-700"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#00A651] text-white text-xs font-semibold hover:bg-emerald-700"
               >
                 <CheckCircle2 className="w-3.5 h-3.5" /> অনুমোদন
               </button>
@@ -65,7 +65,7 @@ export const AdminEmergencyRequestsPage: React.FC = () => {
                 onClick={() => toggleBoard(r.id, r.patientName)}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border ${
                   r.isEmergencyBoard
-                    ? 'border-[#D62828] text-[#D62828] bg-red-50'
+                    ? 'border-[#ED1C24] text-[#ED1C24] bg-red-50'
                     : 'border-slate-200 text-slate-700 bg-white'
                 }`}
               >

@@ -34,7 +34,7 @@ export const VolunteerPage: React.FC = () => {
         campaignsAttended: 0,
         bloodDrivesLed: 0,
         status: 'সক্রিয়',
-        avatarColor: '#D62828',
+        avatarColor: '#ED1C24',
       },
       ...prev,
     ]);
@@ -62,8 +62,8 @@ export const VolunteerPage: React.FC = () => {
             const Icon = b.icon;
             return (
               <div key={b.title} className="bg-white rounded-2xl border border-slate-200 p-6">
-                <Icon className="w-7 h-7 text-[#D62828] mb-3" />
-                <h2 className="text-lg font-bold text-[#102344]">{b.title}</h2>
+                <Icon className="w-7 h-7 text-[#ED1C24] mb-3" />
+                <h2 className="text-lg font-bold text-[#682D91]">{b.title}</h2>
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">{b.text}</p>
               </div>
             );
@@ -72,15 +72,15 @@ export const VolunteerPage: React.FC = () => {
 
         {/* Featured Volunteers */}
         <div>
-          <h2 className="text-2xl font-bold text-[#102344] mb-5">আমাদের উল্লেখযোগ্য স্বেচ্ছাসেবক (ডেমো)</h2>
+          <h2 className="text-2xl font-bold text-[#682D91] mb-5">আমাদের উল্লেখযোগ্য স্বেচ্ছাসেবক (ডেমো)</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {volunteers.slice(0, 6).map((v) => (
               <div key={v.id} className="bg-white rounded-2xl border border-slate-200 p-5 flex items-center gap-4">
                 <AvatarMonogram name={v.name} color={v.avatarColor} size="lg" />
                 <div className="min-w-0">
-                  <div className="font-bold text-[#102344] truncate">{v.name}</div>
+                  <div className="font-bold text-[#682D91] truncate">{v.name}</div>
                   <div className="text-xs text-slate-500">{v.role} · {v.district}</div>
-                  <div className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-[#D62828] tabular-nums">
+                  <div className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-[#ED1C24] tabular-nums">
                     <Award className="w-3.5 h-3.5" />
                     <span>{toBnNumber(v.points)} পয়েন্ট</span>
                   </div>
@@ -92,11 +92,11 @@ export const VolunteerPage: React.FC = () => {
 
         {/* Application Form */}
         <div className="max-w-2xl bg-white rounded-2xl border border-slate-200 p-6 sm:p-8">
-          <h2 className="text-xl font-bold text-[#102344] mb-1">স্বেচ্ছাসেবক নিবন্ধন ফর্ম (ডেমো)</h2>
+          <h2 className="text-xl font-bold text-[#682D91] mb-1">স্বেচ্ছাসেবক নিবন্ধন ফর্ম (ডেমো)</h2>
           <p className="text-xs text-slate-500 mb-6">আপনার আগ্রহ জানান — এটি বর্তমান সেশনের ডেমো তালিকায় যুক্ত হবে।</p>
           {submitted ? (
             <div className="flex items-center gap-3 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-sm text-emerald-900">
-              <CheckCircle2 className="w-5 h-5 text-[#16A34A] shrink-0" />
+              <CheckCircle2 className="w-5 h-5 text-[#00A651] shrink-0" />
               <span>ধন্যবাদ! আপনার আবেদন ডেমো স্বেচ্ছাসেবক তালিকায় যুক্ত হয়েছে।</span>
             </div>
           ) : (
@@ -151,7 +151,7 @@ export const VolunteerPage: React.FC = () => {
               </div>
               <button
                 type="submit"
-                className="px-6 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors"
+                className="px-6 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors"
               >
                 আবেদন জমা দিন
               </button>

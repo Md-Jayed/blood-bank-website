@@ -38,7 +38,7 @@ export const CampaignsPage: React.FC = () => {
         action={
           <Link
             to="/campaign-application"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#D62828] hover:bg-[#A4161A] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#ED1C24] hover:bg-[#C41219] text-white text-sm font-semibold transition-colors whitespace-nowrap"
           >
             <Plus className="w-4 h-4" />
             <span>ক্যাম্পেইনের আবেদন</span>
@@ -55,7 +55,7 @@ export const CampaignsPage: React.FC = () => {
                 type="button"
                 onClick={() => setStatusFilter(s)}
                 className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                  statusFilter === s ? 'bg-[#102344] text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200/70'
+                  statusFilter === s ? 'bg-[#682D91] text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200/70'
                 }`}
               >
                 {s}
@@ -91,7 +91,7 @@ export const CampaignsPage: React.FC = () => {
                       showIcon={false}
                     />
                   </div>
-                  <h3 className="text-lg font-bold text-[#102344] leading-snug">{cmp.title}</h3>
+                  <h3 className="text-lg font-bold text-[#682D91] leading-snug">{cmp.title}</h3>
                   <p className="mt-2 text-xs text-slate-600 leading-relaxed">{cmp.description}</p>
                   <div className="mt-3 pt-3 border-t border-slate-100 space-y-1.5 text-xs text-slate-600">
                     <div className="flex items-center gap-1.5">
@@ -106,13 +106,13 @@ export const CampaignsPage: React.FC = () => {
                   <div className="mt-4">
                     <div className="flex justify-between text-xs text-slate-600 mb-1 tabular-nums">
                       <span>অংশগ্রহণকারী</span>
-                      <span className="font-semibold text-[#102344]">
+                      <span className="font-semibold text-[#682D91]">
                         {toBnNumber(cmp.registeredParticipants)} / {toBnNumber(cmp.expectedParticipants)}
                       </span>
                     </div>
                     <div className="h-2 rounded-full bg-slate-100 overflow-hidden">
                       <div
-                        className="h-full bg-[#D62828] rounded-full"
+                        className="h-full bg-[#ED1C24] rounded-full"
                         style={{
                           width: `${Math.min(100, Math.round((cmp.registeredParticipants / cmp.expectedParticipants) * 100))}%`,
                         }}
@@ -124,7 +124,7 @@ export const CampaignsPage: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => handleJoin(cmp.id, cmp.title)}
-                    className="mt-5 w-full py-2.5 rounded-lg bg-[#102344] hover:bg-[#1C3563] text-white text-xs font-semibold transition-colors"
+                    className="mt-5 w-full py-2.5 rounded-lg bg-[#682D91] hover:bg-[#4F1F70] text-white text-xs font-semibold transition-colors"
                   >
                     অংশগ্রহণের নিবন্ধন (ডেমো)
                   </button>
